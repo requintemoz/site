@@ -103,7 +103,7 @@ section{scroll-margin-top:20px}
 .rev-nota a{color:#fff;white-space:nowrap}
 
 /* restaurante */
-.mesa .duas{padding-top:88px;padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:64px;align-items:start}
+.mesa .duas{padding-top:88px;padding-bottom:88px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:64px;align-items:start}
 .mesa h2{margin-bottom:22px}
 .factos{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--linha)}
 .factos li{padding:12px 0;border-bottom:1px solid var(--linha);display:flex;justify-content:space-between;gap:16px}
@@ -115,11 +115,20 @@ section{scroll-margin-top:20px}
 .mosaico li:first-child{grid-row:span 2}
 .mosaico img{width:100%;height:100%;object-fit:cover}
 .mosaico .legenda{left:12px;bottom:10px}
-.razoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:0;padding-top:40px;padding-bottom:88px}
-.razoes div{border-top:2px solid var(--castanho);padding-top:18px}
-.razoes dt{font-family:var(--serif);font-size:1.5rem;line-height:1.15;color:var(--castanho);margin-bottom:10px}
-.razoes dd{margin:0;color:#3d3128}
-.razoes a{font-weight:700;white-space:nowrap}
+
+/* os nossos espaços: esplanada, sala interior e sala VIP */
+.esp-pano{margin:0;height:clamp(300px,40vw,560px);overflow:hidden;position:relative}
+.esp-ver{display:block;width:100%;height:100%;padding:0;border:0;background:var(--papel);cursor:zoom-in;overflow:hidden}
+.esp-ver img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.esp-ver:hover img{transform:scale(1.03)}
+.esp-pano .legenda{pointer-events:none}
+.esp-cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;padding-top:72px;margin-bottom:36px}
+.esp-cab p{margin:0;color:#3d3128}
+.esp-grelha{list-style:none;margin:0;padding:0 0 88px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.esp-grelha .esp-ver{aspect-ratio:4/5;height:auto;border-radius:6px}
+.esp-grelha h3{font-size:1.7rem;color:var(--castanho);margin:18px 0 8px}
+.esp-grelha p{margin:0;color:#3d3128}
+.esp-grelha a{font-weight:700;white-space:nowrap}
 
 /* eventos: panfletos */
 .eventos{background:var(--papel)}
@@ -205,7 +214,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   .abre{grid-template-columns:1fr;min-height:0}
   .abre figure{order:-1;min-height:0;aspect-ratio:4/3}
   .abre .texto{padding:44px 24px 52px}
-  .rev-cab,.rev-cartoes,.mesa .duas,.clube .larg,.adega .larg,.razoes{grid-template-columns:1fr}
+  .rev-cab,.rev-cartoes,.mesa .duas,.clube .larg,.adega .larg,.esp-cab,.esp-grelha{grid-template-columns:1fr}
   .rev-cab{gap:16px}
   .mosaico{height:auto;grid-template-rows:auto auto}
   .mosaico li{aspect-ratio:1/1}
@@ -217,8 +226,10 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   .nav{order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:.95rem}
   .nav::-webkit-scrollbar{display:none}
   .rev .larg,.mesa .duas,.eventos .larg,.clube .larg,.adega .larg,.fotografias .larg,.contactos .larg{padding-top:60px;padding-bottom:60px}
-  .mesa .duas{gap:36px;padding-bottom:20px}
-  .razoes{gap:28px;padding-top:28px;padding-bottom:60px}
+  .mesa .duas{gap:36px}
+  .esp-cab{padding-top:48px;margin-bottom:28px}
+  .esp-grelha{gap:36px;padding-bottom:60px}
+  .esp-grelha .esp-ver{aspect-ratio:4/3}
   .garrafas img{max-height:340px}
 }
 @media (max-width:560px){
@@ -317,7 +328,8 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     <div class="larg duas">
       <div>
         <h2>O restaurante</h2>
-        <p>Estamos abertos todos os dias, com mesas na esplanada e na sala interior.</p>
+        <p>Estamos abertos todos os dias, com mesas na esplanada e na sala interior, e uma sala VIP para grupos.</p>
+        <p>A carta tem vinhos e espumantes de várias regiões e para vários preços, servidos à garrafa e, alguns, a copo.</p>
         <p>Também fazemos entregas. Para reservar mesa ou encomendar, basta ligar.</p>
         <p>Se alguma coisa não estiver ao seu gosto durante a visita, fale com a supervisora de turno.</p>
         <ul class="factos">
@@ -332,12 +344,35 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
         <li><img src="img/esplanada-mojito.jpg" alt="Mojito numa mesa da esplanada, com o mar ao fundo" loading="lazy" width="1080" height="1135"><span class="legenda">Mojito, na esplanada</span></li>
       </ul>
     </div>
+  </section>
+
+  <section class="espacos" id="espacos" aria-labelledby="esp-tit">
+    <figure class="esp-pano">
+      <button type="button" class="esp-ver" data-f="0" aria-label="Ver as fotografias dos nossos espaços"><img src="img/espaco-esplanada-mar.jpg" alt="Esplanada coberta do restaurante, com mesas altas junto ao muro e o mar ao fundo" loading="lazy" width="1842" height="854"></button>
+      <figcaption class="legenda">A esplanada, sobre a praia do Clube Náutico</figcaption>
+    </figure>
     <div class="larg">
-      <dl class="razoes">
-        <div><dt>Esplanada em frente ao mar</dt><dd>As mesas da esplanada dão directamente para a praia. É o sítio certo para um almoço demorado ou para um copo ao fim da tarde.</dd></div>
-        <div><dt>Uma carta de vinhos variada</dt><dd>Vinhos e espumantes de várias regiões e para vários preços, servidos à garrafa e, alguns, a copo.</dd></div>
-        <div><dt>Sala VIP climatizada</dt><dd>Uma sala privada para grupos até 30 pessoas: almoços de empresa, aniversários e jantares de família. <a href="tel:+258857511629">Reservar a sala</a></dd></div>
-      </dl>
+      <div class="esp-cab">
+        <h2 id="esp-tit">Três ambientes, à sua escolha</h2>
+        <p>Um almoço demorado na esplanada, uma refeição tranquila na sala interior ou um jantar reservado na sala VIP.</p>
+      </div>
+      <ul class="esp-grelha">
+        <li>
+          <button type="button" class="esp-ver" data-f="1" aria-label="Ver as fotografias da esplanada"><img src="img/espaco-esplanada-entrada.jpg" alt="Esplanada à entrada do restaurante, com mesas de madeira e o letreiro Requinte" loading="lazy" width="1086" height="1448"></button>
+          <h3>Esplanada</h3>
+          <p>Mesas altas e baixas à sombra do ripado de madeira, viradas para a praia. É o sítio certo para um almoço ao sol ou para um copo ao fim da tarde.</p>
+        </li>
+        <li>
+          <button type="button" class="esp-ver" data-f="4" aria-label="Ver as fotografias da sala interior"><img src="img/espaco-sala-bar.jpg" alt="Sala interior do restaurante, com cadeiras amarelas e o bar ao fundo" loading="lazy" width="1448" height="1086" style="object-position:62% 50%"></button>
+          <h3>Sala interior</h3>
+          <p>Ampla e luminosa, com o bar ao fundo. Uma boa escolha para os dias de vento ou de chuva e para grupos maiores.</p>
+        </li>
+        <li>
+          <button type="button" class="esp-ver" data-f="6" aria-label="Ver a fotografia da sala VIP"><img src="img/espaco-sala-vip.jpg" alt="Sala VIP climatizada, com sofá, mesas postas e a garrafeira iluminada" loading="lazy" width="1200" height="1600" style="object-position:50% 70%"></button>
+          <h3>Sala VIP</h3>
+          <p>Climatizada, com a garrafeira à vista, para grupos até 30 pessoas: almoços de empresa, aniversários e jantares de família. <a href="tel:+258857511629">Reservar a sala</a></p>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -511,6 +546,15 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
 
   // ---------- galeria: fotografias postas pela equipa na página das fotografias do menu ----------
   var albuns = [], aberto = null, pos = 0, VISIVEIS = 6;
+  var ESPACOS = { descricao: "Os nossos espaços", data: "", fotos: [
+    { url: "img/espaco-esplanada-mar.jpg", legenda: "A esplanada, sobre a praia do Clube Náutico" },
+    { url: "img/espaco-esplanada-entrada.jpg", legenda: "Esplanada, à entrada do restaurante" },
+    { url: "img/espaco-esplanada-praia.jpg", legenda: "Esplanada, com o mar ao fundo" },
+    { url: "img/espaco-esplanada-mesas.jpg", legenda: "Esplanada, mesas altas e baixas" },
+    { url: "img/espaco-sala-bar.jpg", legenda: "Sala interior, com o bar ao fundo" },
+    { url: "img/espaco-sala-mesas.jpg", legenda: "Sala interior" },
+    { url: "img/espaco-sala-vip.jpg", legenda: "Sala VIP" }
+  ] };
   function diaAlbum(d) { var p = String(d || "").slice(0, 10).split("-"); if (p.length < 3) return ""; var t = Number(p[2]) + " de " + MESES[Number(p[1]) - 1]; return p[0] === String(new Date(AGORA).getFullYear()) ? t : t + " de " + p[0]; }
   function nFotos(n) { return n + (n === 1 ? " fotografia" : " fotografias"); }
   function pintaAlbuns(todos) {
@@ -519,17 +563,18 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     document.getElementById("mais-albuns").hidden = todos || albuns.length <= VISIVEIS;
   }
   function mostra() {
-    var a = albuns[aberto], f = a.fotos[pos], img = document.getElementById("v-img");
-    img.src = f.url; img.alt = a.descricao;
-    document.getElementById("v-tit").textContent = a.descricao;
-    document.getElementById("v-cont").textContent = diaAlbum(a.data) + (a.fotos.length > 1 ? ", " + (pos + 1) + " de " + a.fotos.length : "");
+    var a = aberto, f = a.fotos[pos], img = document.getElementById("v-img");
+    img.src = f.url; img.alt = f.legenda || a.descricao;
+    document.getElementById("v-tit").textContent = f.legenda || a.descricao;
+    document.getElementById("v-cont").textContent = [diaAlbum(a.data), a.fotos.length > 1 ? (pos + 1) + " de " + a.fotos.length : ""].filter(Boolean).join(", ");
     document.getElementById("v-ant").hidden = document.getElementById("v-seg").hidden = a.fotos.length < 2;
     if (a.fotos.length > 1) { var prox = new Image(); prox.src = a.fotos[(pos + 1) % a.fotos.length].url; }
   }
   var visor = document.getElementById("visor");
-  function abre(i) { aberto = i; pos = 0; mostra(); if (visor.showModal) visor.showModal(); else visor.setAttribute("open", ""); }
-  function anda(d) { if (aberto === null) return; var n = albuns[aberto].fotos.length; pos = (pos + d + n) % n; mostra(); }
-  document.getElementById("albuns").addEventListener("click", function (e) { var b = e.target.closest("[data-a]"); if (b) abre(+b.dataset.a); });
+  function abre(a, p) { aberto = a; pos = p || 0; mostra(); if (visor.showModal) visor.showModal(); else visor.setAttribute("open", ""); }
+  function anda(d) { if (aberto === null) return; var n = aberto.fotos.length; pos = (pos + d + n) % n; mostra(); }
+  document.getElementById("albuns").addEventListener("click", function (e) { var b = e.target.closest("[data-a]"); if (b) abre(albuns[+b.dataset.a]); });
+  document.getElementById("espacos").addEventListener("click", function (e) { var b = e.target.closest("[data-f]"); if (b) abre(ESPACOS, +b.dataset.f); });
   document.getElementById("mais-albuns").addEventListener("click", function () { pintaAlbuns(true); });
   document.getElementById("v-ant").addEventListener("click", function () { anda(-1); });
   document.getElementById("v-seg").addEventListener("click", function () { anda(1); });
