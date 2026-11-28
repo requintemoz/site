@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Requinte | Restaurante, adega e eventos na Beira</title>
-<meta name="description" content="Requinte Wine Restaurante, na esplanada do Clube Náutico da Beira, e Requinte Adega e Charcutaria. Reservas, entregas e bilhetes para eventos.">
+<meta name="description" content="Requinte Wine Restaurante, no Clube Náutico da Beira, em frente ao mar, e Requinte Adega e Charcutaria. Reservas, entregas e bilhetes para eventos.">
 <link rel="canonical" href="https://requinte.co.mz/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Requinte | Restaurante, adega e eventos na Beira">
-<meta property="og:description" content="Marisco, grelhados e vinhos na esplanada do Clube Náutico da Beira.">
+<meta property="og:description" content="Marisco, grelhados e vinhos numa esplanada em frente ao mar, no Clube Náutico da Beira.">
 <meta property="og:url" content="https://requinte.co.mz/">
 <meta property="og:image" content="https://requinte.co.mz/img/combo-marisco.jpg">
 <meta name="theme-color" content="#ffffff">
@@ -31,6 +31,7 @@
   --sans:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--tinta);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;font-optical-sizing:auto}
 img{display:block;max-width:100%;height:auto}
@@ -45,7 +46,7 @@ p{margin:0 0 16px;max-width:58ch}
 .topo .larg{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:12px;padding-bottom:12px}
 .topo img{height:58px;width:auto}
 .nav{display:flex;gap:28px;font-weight:600;font-stretch:90%}
-.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover{border-color:var(--castanho)}
 
 .abre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center;padding-top:56px;padding-bottom:72px}
@@ -114,6 +115,31 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
 .redes a:hover{color:var(--castanho)}
 .redes svg{width:18px;height:18px}
 
+.ver-menu{margin-top:24px}
+.fotografias .larg{padding-top:72px;padding-bottom:72px}
+.fotografias h2{margin-bottom:16px}
+.albuns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 28px;margin-top:32px}
+.album{display:block;width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.album img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:var(--papel)}
+.album b{display:block;font-family:var(--serif);font-weight:500;font-size:1.4rem;line-height:1.15;color:var(--castanho);margin-top:14px}
+.album span{display:block;color:var(--cinza);font-size:.93rem;margin-top:4px}
+.album:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.mais{margin-top:32px;border:0;cursor:pointer;font:inherit;font-weight:700}
+.visor{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:none;max-height:none;background:#0f0c0a;color:#efe6d6}
+.visor::backdrop{background:#0f0c0a}
+.visor figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 72px 20px}
+.visor img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain;width:auto;height:auto}
+.visor figcaption{margin-top:16px;text-align:center;max-width:60ch}
+.visor figcaption b{display:block;font-family:var(--serif);font-weight:500;font-size:1.3rem;color:var(--champanhe)}
+.visor figcaption span{font-size:.92rem;color:#cdbf9f}
+.visor button{position:absolute;border:0;background:rgba(255,255,255,.1);color:#fff;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font:inherit}
+.visor button:hover{background:rgba(255,255,255,.2)}
+.visor button svg{width:22px;height:22px}
+.visor button[hidden]{display:none}
+.v-fechar{top:12px;right:12px}
+.v-ant{left:12px;top:50%;margin-top:-24px}
+.v-seg{right:12px;top:50%;margin-top:-24px}
+
 @media (max-width:900px){
   .abre,.duas,.adega .larg,.eventos .larg,.razoes{grid-template-columns:1fr;gap:32px}
   .clube .larg{grid-template-columns:1fr;gap:20px;padding-top:52px}
@@ -121,7 +147,11 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
   .abre{padding-top:36px;padding-bottom:48px}
   .mesa .larg,.adega .larg,.eventos .larg,.contactos .larg{padding-top:52px;padding-bottom:52px}
   .grelha{grid-template-columns:1fr;gap:28px}
-  .nav{display:none}
+  .topo .larg{flex-wrap:wrap;gap:6px 20px}
+  .nav{order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:.95rem}
+  .nav::-webkit-scrollbar{display:none}
+  .albuns{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}
+  .fotografias .larg{padding-top:52px;padding-bottom:52px}
 }
 @media (max-width:560px){
   body{font-size:1rem}
@@ -130,6 +160,9 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
   .btn{width:100%}
   .pratos{gap:8px}
   .lista a{flex-direction:column;gap:2px}
+  .albuns{grid-template-columns:1fr}
+  .visor figure{padding:60px 12px 16px}
+  .v-ant,.v-seg{top:auto;bottom:14px;margin-top:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -140,8 +173,10 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
     <a href="./"><img src="img/logo-requinte.png" alt="Requinte Wine Restaurante" width="101" height="58"></a>
     <nav class="nav" aria-label="Secções">
       <a href="#restaurante">Restaurante</a>
+      <a href="menu/">Menu</a>
       <a href="#adega">Adega e charcutaria</a>
       <a href="#eventos">Eventos</a>
+      <a href="#fotografias" id="nav-fotos" hidden>Fotografias</a>
       <a href="#contactos">Contactos</a>
     </nav>
   </div>
@@ -151,7 +186,7 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
   <section class="larg abre">
     <div>
       <h1>À mesa, de frente para o mar da Beira</h1>
-      <p>A esplanada do Requinte Wine Restaurante fica mesmo em frente ao mar, dentro do Clube Náutico da Beira. Servimos marisco, grelhados e pizzas, com uma carta de mais de 60 vinhos e espumantes.</p>
+      <p>O Requinte Wine Restaurante fica no Clube Náutico da Beira, com uma esplanada sobre a praia. Servimos marisco, grelhados e pizzas, acompanhados por uma carta de mais de 60 vinhos e espumantes.</p>
       <div class="botoes">
         <a class="btn" href="tel:+258857511629">Reservar mesa</a>
         <a class="btn sec" href="https://bilhetes.requinte.co.mz/">Bilhetes para eventos</a>
@@ -167,12 +202,14 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
     <div class="larg duas">
       <div>
         <h2>O restaurante</h2>
-        <p>Estamos abertos todos os dias. Pode sentar-se na esplanada, com o mar à frente, ou no interior.</p>
-        <p>Também fazemos entregas. Para encomendar ou reservar, basta ligar.</p>
+        <p>Estamos abertos todos os dias, com mesas na esplanada e na sala interior.</p>
+        <p>Também fazemos entregas. Para reservar mesa ou encomendar, basta ligar.</p>
+        <p>Se alguma coisa não estiver ao seu gosto durante a visita, fale com a supervisora de turno.</p>
         <ul class="factos">
           <li><span>Reservas e entregas</span><a href="tel:+258857511629">85 751 1629</a></li>
           <li><span>Onde</span><a href="https://www.google.com/maps/place/?q=place_id:ChIJ9y6JsQ9AKh8R-BHwmpiaZTs" target="_blank" rel="noopener">Ver no mapa</a></li>
         </ul>
+        <a class="btn ver-menu" href="menu/">Ver o menu</a>
       </div>
       <ul class="pratos">
         <li><figure><img src="img/camarao-tigre.jpg" alt="" loading="lazy" width="900" height="697"><figcaption>Camarão tigre grelhado</figcaption></figure></li>
@@ -182,9 +219,9 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
     </div>
     <div class="larg">
       <dl class="razoes">
-        <div><dt>Esplanada em frente ao mar</dt><dd>As mesas da esplanada dão directamente para a praia. É o sítio para um almoço demorado ou para ver o fim da tarde.</dd></div>
-        <div><dt>Uma carta de vinhos a sério</dt><dd>Mais de 60 vinhos e espumantes, de várias regiões e para vários preços, servidos à garrafa e, em alguns casos, a copo.</dd></div>
-        <div><dt>Sala VIP climatizada</dt><dd>Uma sala reservada, com ar condicionado, para grupos até 30 pessoas: almoços de empresa, aniversários e jantares de família. <a href="tel:+258857511629">Reservar a sala</a></dd></div>
+        <div><dt>Esplanada em frente ao mar</dt><dd>As mesas da esplanada dão directamente para a praia. É o sítio certo para um almoço demorado ou para um copo ao fim da tarde.</dd></div>
+        <div><dt>Uma carta de vinhos variada</dt><dd>Vinhos e espumantes de várias regiões e para vários preços, servidos à garrafa e, alguns, a copo.</dd></div>
+        <div><dt>Sala VIP climatizada</dt><dd>Uma sala privada para grupos até 30 pessoas: almoços de empresa, aniversários e jantares de família. <a href="tel:+258857511629">Reservar a sala</a></dd></div>
       </dl>
     </div>
   </section>
@@ -194,7 +231,9 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
       <img src="img/logo-cnb.jpg" alt="Clube Náutico da Beira" width="287" height="360" loading="lazy">
       <div>
         <h2>No Clube Náutico da Beira</h2>
-        <p>O restaurante funciona dentro do Clube Náutico da Beira, o clube de desportos náuticos da cidade, à beira da praia.</p>
+        <p>O Clube Náutico da Beira, onde fica o restaurante, foi reconstruído depois do ciclone Idai, em 2019. Hoje oferece vela e canoagem, pesca desportiva, natação, ténis e taekwondo, e tem uma piscina com bar.</p>
+        <p>Não precisa de ser sócio para vir ao restaurante. O clube cobra 50 MT de entrada. Se consumir mais de 500 MT, peça ao garçom que desconte os 50 MT na conta.</p>
+        <p><a href="https://clubenautico.co.mz/" target="_blank" rel="noopener">Visitar o site do Clube Náutico</a></p>
       </div>
     </div>
   </section>
@@ -203,8 +242,8 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
     <div class="larg">
       <div>
         <h2>Adega e charcutaria</h2>
-        <p>A Requinte Adega e Charcutaria fica junto ao Aeroporto Internacional da Beira, a cerca de 3 km do Clube Náutico. É a nossa loja de vinhos, bebidas espirituosas e charcutaria.</p>
-        <p>Muitos dos vinhos da carta do restaurante podem ser comprados aqui, para levar para casa.</p>
+        <p>A Requinte Adega e Charcutaria é a nossa loja de vinhos, bebidas espirituosas e charcutaria. Fica junto ao Aeroporto Internacional da Beira, a cerca de 3 km do Clube Náutico.</p>
+        <p>Encontra aqui todos os vinhos da carta do restaurante e muitos outros, para levar para casa.</p>
       </div>
       <div class="rotulo" aria-hidden="true">
         <b>Requinte<br>Adega e Charcutaria</b>
@@ -217,10 +256,19 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
     <div class="larg">
       <div>
         <h2>Eventos</h2>
-        <p>Organizamos jantares, festas e concertos no Clube Náutico. Os bilhetes compram-se online: pode reservar e pagar mais tarde, e o bilhete chega ao seu WhatsApp.</p>
+        <p>Organizamos jantares, festas e concertos no Clube Náutico. Os bilhetes compram-se online e chegam por WhatsApp. Em muitos eventos, pode reservar e pagar mais tarde.</p>
         <a class="btn" href="https://bilhetes.requinte.co.mz/">Ver eventos e comprar bilhetes</a>
       </div>
       <ul class="lista" id="lista" aria-label="Próximos eventos"></ul>
+    </div>
+  </section>
+
+  <section class="fotografias" id="fotografias" hidden>
+    <div class="larg">
+      <h2>Fotografias</h2>
+      <p>Momentos dos nossos eventos e do dia-a-dia no restaurante.</p>
+      <div class="albuns" id="albuns"></div>
+      <button class="btn sec mais" type="button" id="mais-albuns" hidden>Ver mais fotografias</button>
     </div>
   </section>
 
@@ -230,7 +278,7 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
       <div class="grelha">
         <div><h3>Reservas e entregas</h3><a class="grande" href="tel:+258857511629">85 751 1629</a><p>Restaurante, todos os dias.</p></div>
         <div><h3>Eventos e bilhetes</h3><a class="grande" href="tel:+258846262054">84 626 2054</a><p><a href="https://bilhetes.requinte.co.mz/">bilhetes.requinte.co.mz</a></p></div>
-        <div><h3>Email</h3><a class="grande" href="mailto:requinte.moz@gmail.com" style="font-size:1.25rem">requinte.moz@gmail.com</a><p>Clube Náutico da Beira, Beira, Moçambique.</p></div>
+        <div><h3>Email e morada</h3><a class="grande" href="mailto:requinte.moz@gmail.com" style="font-size:1.25rem">requinte.moz@gmail.com</a><p>Clube Náutico da Beira, Beira, Moçambique.</p></div>
       </div>
     </div>
   </section>
@@ -245,6 +293,13 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
     </span>
   </div>
 </footer>
+
+<dialog class="visor" id="visor" aria-label="Fotografias">
+  <figure><img id="v-img" alt=""><figcaption><b id="v-tit"></b><span id="v-cont"></span></figcaption></figure>
+  <button type="button" class="v-ant" id="v-ant" aria-label="Fotografia anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="v-seg" id="v-seg" aria-label="Fotografia seguinte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button type="button" class="v-fechar" id="v-fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</dialog>
 
 <script>
 (function () {
@@ -261,6 +316,54 @@ figcaption{font-size:.88rem;color:var(--cinza);margin-top:8px}
       document.getElementById("lista").innerHTML = d.slice(0, 4).map(function (e) {
         return "<li><a href=\"https://bilhetes.requinte.co.mz/comprar/?e=" + encodeURIComponent(e.slug) + "\"><b>" + esc(e.nome) + "</b><span>" + data(e.inicio_em) + "</span></a></li>";
       }).join("");
+    }).catch(function () {});
+
+  // galeria: fotografias de eventos e momentos, postas pela equipa na página das fotografias do menu
+  var URL_FOTOS = "https://kbyjspzkcvsurzpypfum.supabase.co/rest/v1/rpc/fn_fotos_site";
+  var albuns = [], aberto = null, pos = 0, VISIVEIS = 6;
+  function dia(d) { var p = String(d || "").slice(0, 10).split("-"); if (p.length < 3) return ""; var t = Number(p[2]) + " de " + MESES[Number(p[1]) - 1]; return p[0] === String(new Date().getFullYear()) ? t : t + " de " + p[0]; }
+  function nFotos(n) { return n + (n === 1 ? " fotografia" : " fotografias"); }
+  function pintaAlbuns(todos) {
+    var el = document.getElementById("albuns"), lista = todos ? albuns : albuns.slice(0, VISIVEIS);
+    el.innerHTML = lista.map(function (a, i) {
+      return '<button type="button" class="album" data-a="' + i + '"><img loading="lazy" alt="" src="' + esc(a.fotos[0].mini) + '"><b>' + esc(a.descricao) + "</b><span>" + dia(a.data) + ", " + nFotos(a.fotos.length) + "</span></button>";
+    }).join("");
+    document.getElementById("mais-albuns").hidden = todos || albuns.length <= VISIVEIS;
+  }
+  function mostra() {
+    var a = albuns[aberto], f = a.fotos[pos], img = document.getElementById("v-img");
+    img.src = f.url; img.alt = a.descricao;
+    document.getElementById("v-tit").textContent = a.descricao;
+    document.getElementById("v-cont").textContent = dia(a.data) + (a.fotos.length > 1 ? ", " + (pos + 1) + " de " + a.fotos.length : "");
+    document.getElementById("v-ant").hidden = document.getElementById("v-seg").hidden = a.fotos.length < 2;
+    if (a.fotos.length > 1) { var prox = new Image(); prox.src = a.fotos[(pos + 1) % a.fotos.length].url; }
+  }
+  function abre(i) { aberto = i; pos = 0; mostra(); var v = document.getElementById("visor"); if (v.showModal) v.showModal(); else v.setAttribute("open", ""); }
+  function anda(d) { if (aberto === null) return; var n = albuns[aberto].fotos.length; pos = (pos + d + n) % n; mostra(); }
+  var visor = document.getElementById("visor");
+  document.getElementById("albuns").addEventListener("click", function (e) { var b = e.target.closest("[data-a]"); if (b) abre(+b.dataset.a); });
+  document.getElementById("mais-albuns").addEventListener("click", function () { pintaAlbuns(true); });
+  document.getElementById("v-ant").addEventListener("click", function () { anda(-1); });
+  document.getElementById("v-seg").addEventListener("click", function () { anda(1); });
+  document.getElementById("v-fechar").addEventListener("click", function () { visor.close(); });
+  visor.addEventListener("close", function () { aberto = null; });
+  visor.addEventListener("keydown", function (e) { if (e.key === "ArrowLeft") anda(-1); else if (e.key === "ArrowRight") anda(1); });
+  var x0 = null;
+  visor.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  visor.addEventListener("touchend", function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 50) anda(dx < 0 ? 1 : -1); });
+  fetch(URL_FOTOS, { method: "POST", headers: { apikey: CHAVE, Authorization: "Bearer " + CHAVE, "Content-Type": "application/json" }, body: "{}" })
+    .then(function (r) { return r.ok ? r.json() : []; })
+    .then(function (fs) {
+      if (!Array.isArray(fs) || !fs.length) return;
+      var idx = {};
+      fs.forEach(function (f) {
+        var k = String(f.descricao).trim().toLowerCase() + "|" + String(f.data).slice(0, 10);
+        if (!(k in idx)) { idx[k] = albuns.length; albuns.push({ descricao: f.descricao, data: f.data, fotos: [] }); }
+        albuns[idx[k]].fotos.push(f);
+      });
+      albuns.forEach(function (a) { a.fotos.reverse(); }); // dentro de cada álbum, pela ordem em que foram postas
+      pintaAlbuns(false);
+      document.getElementById("fotografias").hidden = false; document.getElementById("nav-fotos").hidden = false;
     }).catch(function () {});
 })();
 </script>
