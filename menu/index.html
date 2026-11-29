@@ -3,16 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Menu | Requinte Wine Restaurante</title>
-<meta name="description" content="Menu do Requinte Wine Restaurante, no Clube Náutico da Beira: pratos, bebidas e vinhos, com os preços em vigor.">
+<title>Menu | Requinte Wine Restaurante, Beira</title>
+<meta name="description" content="Menu do Requinte Wine Restaurante, no Clube Náutico da Beira: marisco, grelhados, pizzas, bebidas e mais de 60 vinhos, com os preços em vigor.">
 <link rel="canonical" href="https://requinte.co.mz/menu/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Menu | Requinte Wine Restaurante">
+<meta property="og:site_name" content="Requinte Wine Restaurante">
+<meta property="og:locale" content="pt_MZ">
+<meta property="og:title" content="Menu | Requinte Wine Restaurante, Beira">
 <meta property="og:description" content="Pratos, bebidas e vinhos do Requinte, no Clube Náutico da Beira.">
 <meta property="og:url" content="https://requinte.co.mz/menu/">
 <meta property="og:image" content="https://requinte.co.mz/img/combo-marisco.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="../img/logo-requinte.png">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../img/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://requinte.co.mz/menu/#pagina",
+  "url": "https://requinte.co.mz/menu/",
+  "name": "Menu do Requinte Wine Restaurante",
+  "inLanguage": "pt",
+  "about": { "@id": "https://requinte.co.mz/#restaurante" },
+  "mainEntity": {
+    "@type": "Restaurant",
+    "@id": "https://requinte.co.mz/#restaurante",
+    "name": "Requinte Wine Restaurante",
+    "url": "https://requinte.co.mz/",
+    "telephone": "+258857511629",
+    "hasMenu": "https://requinte.co.mz/menu/",
+    "address": { "@type": "PostalAddress", "streetAddress": "Clube Náutico da Beira", "addressLocality": "Beira", "addressRegion": "Sofala", "addressCountry": "MZ" }
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Requinte", "item": "https://requinte.co.mz/" },
+      { "@type": "ListItem", "position": 2, "name": "Menu", "item": "https://requinte.co.mz/menu/" }
+    ]
+  }
+}
+</script>
 <link rel="preload" href="../fontes/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -132,7 +164,7 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
 <body>
 <header class="topo">
   <div class="larg">
-    <a href="../"><img src="../img/logo-requinte.png" alt="Requinte Wine Restaurante" width="101" height="58"></a>
+    <a href="../"><img src="../img/logo-requinte-116.png" alt="Requinte Wine Restaurante" width="101" height="58"></a>
     <nav class="nav" aria-label="Site">
       <a href="../#restaurante">Restaurante</a>
       <a href="./" aria-current="page">Menu</a>
@@ -147,7 +179,7 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
 <main>
   <section class="estreito cabeca">
     <h1>Menu</h1>
-    <p>Pratos, bebidas e vinhos do Requinte Wine Restaurante, com os preços em vigor no restaurante.</p>
+    <p>Pratos, bebidas e vinhos do Requinte Wine Restaurante, no Clube Náutico da Beira, com os preços em vigor no restaurante.</p>
     <p class="nota">Para pedir, use o código QR da sua mesa ou chame o garçom.</p>
     <div class="procura"><input id="procura" type="search" placeholder="Procurar no menu" autocomplete="off" aria-label="Procurar no menu"></div>
   </section>
@@ -165,6 +197,7 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
 
   <div class="estreito conteudo" id="conteudo" aria-live="polite">
     <p class="estado" id="estado">A carregar o menu...</p>
+    <noscript><p>Para ver o menu, active o JavaScript no navegador ou ligue para o <a href="tel:+258857511629">85 751 1629</a>.</p></noscript>
   </div>
 
   <section class="aviso">
@@ -312,6 +345,41 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
   // abre logo com o último menu guardado neste aparelho (até 3 dias) e actualiza-se por trás
   try { var c = JSON.parse(localStorage.getItem(CACHE) || "null"); if (c && c.m && Array.isArray(c.m.menu) && Date.now() - c.t < 3 * 86400000) { M = c.m; preparar(); render(); } } catch (x) {}
   carregar();
+})();
+</script>
+<script>
+// contagem de visitas, sem cookies e sem guardar o endereço IP: página, origem da visita e cliques em telefone, bilhetes, menu e redes
+(function () {
+  try {
+    if (navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent)) return;
+    var END = "https://kbyjspzkcvsurzpypfum.supabase.co/rest/v1/rpc/fn_site_registar", K = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtieWpzcHprY3ZzdXJ6cHlwZnVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM1MjI5ODksImV4cCI6MjEwOTA5ODk4OX0.cd5yrY8yBX7uJmLRzAhzXqf51JZmElqt3YCBs43Fq70";
+    var q = new URLSearchParams(location.search), ses = "";
+    try { ses = sessionStorage.getItem("rq_ses") || ""; if (!ses) { ses = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); sessionStorage.setItem("rq_ses", ses); } } catch (e) { ses = "t" + Math.random().toString(36).slice(2, 12); }
+    var ori = ""; try { if (document.referrer) { var h = new URL(document.referrer).hostname; if (h !== location.hostname) ori = h; } } catch (e) {}
+    var base = { pg: location.pathname, r: ori, us: q.get("utm_source") || "", um: q.get("utm_medium") || "", uc: q.get("utm_campaign") || "", s: ses,
+      d: window.matchMedia && matchMedia("(max-width: 760px)").matches ? "m" : "c", l: (navigator.language || "").slice(0, 5) };
+    var envia = function (t, a) {
+      var b = { t: t, a: a || "" }; for (var k in base) b[k] = base[k];
+      try { fetch(END, { method: "POST", keepalive: true, headers: { apikey: K, Authorization: "Bearer " + K, "Content-Type": "application/json" }, body: JSON.stringify({ p: b }) }).catch(function () {}); } catch (e) {}
+    };
+    envia("v");
+    document.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a[href]") : null; if (!a) return;
+      var h = a.getAttribute("href") || "", alvo = "";
+      if (/^tel:\+?258857511629/.test(h)) alvo = "tel-reservas";
+      else if (/^tel:\+?258846262054/.test(h)) alvo = "tel-eventos";
+      else if (/^tel:/.test(h)) alvo = "tel";
+      else if (/^mailto:/.test(h)) alvo = "email";
+      else if (/bilhetes\.requinte\.co\.mz/.test(h)) alvo = "bilhetes";
+      else if (/instagram\.com/.test(h)) alvo = "instagram";
+      else if (/facebook\.com/.test(h)) alvo = "facebook";
+      else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(h)) alvo = "mapa";
+      else if (/wa\.me|whatsapp\.com/.test(h)) alvo = "whatsapp";
+      else if (/clubenautico\.co\.mz/.test(h)) alvo = "clube";
+      else if (/(^|\/)menu\/?$/.test(h)) alvo = "menu";
+      if (alvo) envia("c", alvo);
+    }, true);
+  } catch (e) {}
 })();
 </script>
 </body>

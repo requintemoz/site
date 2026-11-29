@@ -3,19 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Requinte | Restaurante, adega e eventos na Beira</title>
-<meta name="description" content="Requinte Wine Restaurante, no Clube Náutico da Beira, em frente ao mar, e Requinte Adega e Charcutaria. Menu, reservas, entregas e bilhetes para eventos.">
+<title>Requinte | Restaurante na Beira, em frente ao mar</title>
+<meta name="description" content="Restaurante no Clube Náutico da Beira, com esplanada em frente ao mar. Marisco, grelhados, pizzas e mais de 60 vinhos. Reservas e entregas: 85 751 1629.">
 <link rel="canonical" href="https://requinte.co.mz/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Requinte | Restaurante, adega e eventos na Beira">
+<meta property="og:site_name" content="Requinte Wine Restaurante">
+<meta property="og:locale" content="pt_MZ">
+<meta property="og:title" content="Requinte | Restaurante na Beira, em frente ao mar">
 <meta property="og:description" content="Marisco, grelhados e vinhos numa esplanada em frente ao mar, no Clube Náutico da Beira.">
 <meta property="og:url" content="https://requinte.co.mz/">
 <meta property="og:image" content="https://requinte.co.mz/img/partilha.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="img/logo-requinte.png">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fontes/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/esplanada-caipirinha.jpg" as="image">
+<link rel="preload" as="image" href="img/esplanada-caipirinha.jpg" imagesrcset="img/esplanada-caipirinha-480.jpg 480w, img/esplanada-caipirinha-800.jpg 800w, img/esplanada-caipirinha.jpg 1080w" imagesizes="(max-width:1000px) 100vw, 50vw">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://requinte.co.mz/#restaurante",
+  "name": "Requinte Wine Restaurante",
+  "alternateName": ["Requinte", "Restaurante do Clube Náutico da Beira"],
+  "description": "Restaurante no Clube Náutico da Beira, com esplanada em frente ao mar, sala interior e sala VIP climatizada para grupos até 30 pessoas. Marisco, grelhados, pizzas e uma carta com mais de 60 vinhos e espumantes. Aberto todos os dias, com entregas.",
+  "url": "https://requinte.co.mz/",
+  "logo": "https://requinte.co.mz/img/logo-requinte.png",
+  "image": [
+    "https://requinte.co.mz/img/espaco-esplanada-mar.jpg",
+    "https://requinte.co.mz/img/partilha.jpg",
+    "https://requinte.co.mz/img/combo-marisco.jpg",
+    "https://requinte.co.mz/img/espaco-sala-vip.jpg"
+  ],
+  "telephone": "+258857511629",
+  "email": "requinte.moz@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Clube Náutico da Beira",
+    "addressLocality": "Beira",
+    "addressRegion": "Sofala",
+    "addressCountry": "MZ"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -19.85181, "longitude": 34.87720 },
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJ9y6JsQ9AKh8R-BHwmpiaZTs",
+  "servesCuisine": ["Marisco", "Grelhados", "Pizzas"],
+  "priceRange": "$$",
+  "currenciesAccepted": "MZN",
+  "acceptsReservations": true,
+  "menu": "https://requinte.co.mz/menu/",
+  "hasMenu": "https://requinte.co.mz/menu/",
+  "containedInPlace": { "@type": "SportsClub", "name": "Clube Náutico da Beira", "url": "https://clubenautico.co.mz/" },
+  "sameAs": [
+    "https://www.instagram.com/requintegroup/",
+    "https://www.facebook.com/profile.php?id=61577727187553"
+  ]
+}
+</script>
 <style>
 @font-face{font-family:"Bodoni Moda";src:url("fontes/bodoni-moda.woff2") format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"Archivo";src:url("fontes/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
@@ -95,7 +142,7 @@ section{scroll-margin-top:20px}
 .rev-cartao h3{font-size:1.9rem;color:#fff}
 .rev-cartao .nome{color:var(--champanhe);font-size:.95rem;margin:6px 0 14px}
 .rev-cartao p{color:#d9cdb8}
-.preco{margin-top:auto;padding-top:18px;border-top:1px solid rgba(232,211,166,.2)}
+.preco{margin-top:auto;padding-top:18px;border-top:1px solid rgba(232,211,166,.2);min-height:104px}
 .preco b{display:block;font-family:var(--serif);font-weight:500;font-size:1.9rem;color:var(--champanhe);line-height:1.1}
 .preco span{display:block;color:#cdbf9f;font-size:.93rem;margin-top:4px}
 .rev-cartao .btn{margin-top:18px;align-self:flex-start}
@@ -249,12 +296,13 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
 </style>
 </head>
 <body>
-<div class="aviso-rev" id="aviso-rev" hidden>
-  <div class="larg"><span id="aviso-txt">Réveillon no Clube Náutico, 31 de Dezembro.</span><a href="#reveillon">Ver como passar a noite connosco</a></div>
+<div class="aviso-rev" id="aviso-rev">
+  <div class="larg"><span id="aviso-txt">Réveillon no Clube Náutico, 31 de Dezembro. Bilhetes à venda.</span><a href="#reveillon">Ver como passar a noite connosco</a></div>
 </div>
+<script>(function(){var m=location.search.match(/[?&]agora=([^&]+)/),t=m?new Date(decodeURIComponent(m[1])).getTime():Date.now();if(t>=new Date("2026-12-30T23:59:59+02:00").getTime()){var e=document.getElementById("aviso-rev");e.parentNode.removeChild(e);}})();</script>
 <header class="topo">
   <div class="larg">
-    <a href="./"><img src="img/logo-requinte.png" alt="Requinte Wine Restaurante" width="101" height="58"></a>
+    <a href="./"><img src="img/logo-requinte-116.png" alt="Requinte Wine Restaurante" width="101" height="58"></a>
     <nav class="nav" aria-label="Secções">
       <a href="#restaurante">Restaurante</a>
       <a href="menu/">Menu</a>
@@ -278,12 +326,12 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       </div>
     </div>
     <figure>
-      <img src="img/esplanada-caipirinha.jpg" alt="Caipirinha de maracujá numa mesa da esplanada, com a praia e o mar ao fundo" width="1080" height="1135">
+      <img src="img/esplanada-caipirinha.jpg" srcset="img/esplanada-caipirinha-480.jpg 480w, img/esplanada-caipirinha-800.jpg 800w, img/esplanada-caipirinha.jpg 1080w" sizes="(max-width:1000px) 100vw, 50vw" fetchpriority="high" alt="Caipirinha de maracujá numa mesa da esplanada, com a praia e o mar ao fundo" width="1080" height="1135">
       <figcaption class="legenda">Caipirinha de maracujá, na esplanada</figcaption>
     </figure>
   </section>
 
-  <section class="rev" id="reveillon" hidden aria-labelledby="rev-tit">
+  <section class="rev" id="reveillon" aria-labelledby="rev-tit">
     <div class="larg">
       <div class="rev-cab">
         <div>
@@ -297,7 +345,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       </div>
       <div class="rev-cartoes" id="rev-cartoes">
         <article class="rev-cartao">
-          <div class="arte"><img src="img/arte-requinte-reveillon.jpg" alt="" width="1078" height="360"></div>
+          <div class="arte"><img src="img/arte-requinte-reveillon.jpg" srcset="img/arte-requinte-reveillon-600.jpg 600w, img/arte-requinte-reveillon-800.jpg 800w, img/arte-requinte-reveillon.jpg 1078w" sizes="(max-width:1000px) 100vw, 580px" alt="" width="1078" height="360"></div>
           <div class="corpo">
             <h3>Jantar no restaurante</h3>
             <span class="nome">Requinte Réveillon</span>
@@ -308,9 +356,9 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
           </div>
         </article>
         <article class="rev-cartao">
-          <div class="arte"><img src="img/arte-reveillon-praia.jpg" alt="" width="1200" height="352"></div>
+          <div class="arte"><img src="img/arte-reveillon-praia.jpg" srcset="img/arte-reveillon-praia-600.jpg 600w, img/arte-reveillon-praia-800.jpg 800w, img/arte-reveillon-praia.jpg 1200w" sizes="(max-width:1000px) 100vw, 580px" alt="" width="1200" height="352"></div>
           <div class="corpo">
-            <span class="apoio"><img src="img/logo-corona.png" alt="" width="255" height="160">Com Corona</span>
+            <span class="apoio"><img src="img/logo-corona-40.png" alt="" width="64" height="40">Com Corona</span>
             <h3>Festa na praia</h3>
             <span class="nome">Réveillon na Praia do Clube Náutico (Rampa)</span>
             <p>Na praia, junto à rampa de pesca, com DJs da África do Sul e de Moçambique. Portas às 19h, início às 21h.</p>
@@ -323,6 +371,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       <p class="rev-nota" id="rev-nota">Venda online até 30 de Dezembro, às 23:59. Os bilhetes chegam por WhatsApp. Informações: <a href="tel:+258846262054">84 626 2054</a>.</p>
     </div>
   </section>
+  <script>(function(){var m=location.search.match(/[?&]agora=([^&]+)/),t=m?new Date(decodeURIComponent(m[1])).getTime():Date.now();if(t>=new Date("2027-01-03T00:00:00+02:00").getTime()){var e=document.getElementById("reveillon");e.parentNode.removeChild(e);}})();</script>
 
   <section class="mesa" id="restaurante">
     <div class="larg duas">
@@ -339,16 +388,16 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
         <a class="btn ver-menu" href="menu/">Ver o menu</a>
       </div>
       <ul class="mosaico">
-        <li><img src="img/combo-marisco.jpg" alt="Travessa de marisco com lagosta, camarão, lulas e amêijoas" loading="lazy" width="1100" height="1045"><span class="legenda">Combo de marisco</span></li>
-        <li><img src="img/camarao-tigre.jpg" alt="Camarão tigre grelhado com legumes" loading="lazy" width="900" height="697"><span class="legenda">Camarão tigre grelhado</span></li>
-        <li><img src="img/esplanada-mojito.jpg" alt="Mojito numa mesa da esplanada, com o mar ao fundo" loading="lazy" width="1080" height="1135"><span class="legenda">Mojito, na esplanada</span></li>
+        <li><img src="img/combo-marisco.jpg" srcset="img/combo-marisco-480.jpg 480w, img/combo-marisco-800.jpg 800w, img/combo-marisco.jpg 1100w" sizes="(max-width:1000px) 58vw, 420px" alt="Travessa de marisco com lagosta, camarão, lulas e amêijoas" loading="lazy" width="1100" height="1045"><span class="legenda">Combo de marisco</span></li>
+        <li><img src="img/camarao-tigre.jpg" srcset="img/camarao-tigre-400.jpg 400w, img/camarao-tigre-700.jpg 700w, img/camarao-tigre.jpg 900w" sizes="(max-width:1000px) 42vw, 300px" alt="Camarão tigre grelhado com legumes" loading="lazy" width="900" height="697"><span class="legenda">Camarão tigre grelhado</span></li>
+        <li><img src="img/esplanada-mojito.jpg" srcset="img/esplanada-mojito-400.jpg 400w, img/esplanada-mojito-700.jpg 700w, img/esplanada-mojito.jpg 1080w" sizes="(max-width:1000px) 42vw, 300px" alt="Mojito numa mesa da esplanada, com o mar ao fundo" loading="lazy" width="1080" height="1135"><span class="legenda">Mojito, na esplanada</span></li>
       </ul>
     </div>
   </section>
 
   <section class="espacos" id="espacos" aria-labelledby="esp-tit">
     <figure class="esp-pano">
-      <button type="button" class="esp-ver" data-f="0" aria-label="Ver as fotografias dos nossos espaços"><img src="img/espaco-esplanada-mar.jpg" alt="Esplanada coberta do restaurante, com mesas altas junto ao muro e o mar ao fundo" loading="lazy" width="1842" height="854"></button>
+      <button type="button" class="esp-ver" data-f="0" aria-label="Ver as fotografias dos nossos espaços"><img src="img/espaco-esplanada-mar.jpg" srcset="img/espaco-esplanada-mar-800.jpg 800w, img/espaco-esplanada-mar-1280.jpg 1280w, img/espaco-esplanada-mar.jpg 1842w" sizes="100vw" alt="Esplanada coberta do restaurante, com mesas altas junto ao muro e o mar ao fundo" loading="lazy" width="1842" height="854"></button>
       <figcaption class="legenda">A esplanada, sobre a praia do Clube Náutico</figcaption>
     </figure>
     <div class="larg">
@@ -358,17 +407,17 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       </div>
       <ul class="esp-grelha">
         <li>
-          <button type="button" class="esp-ver" data-f="1" aria-label="Ver as fotografias da esplanada"><img src="img/espaco-esplanada-entrada.jpg" alt="Esplanada à entrada do restaurante, com mesas de madeira e o letreiro Requinte" loading="lazy" width="1086" height="1448"></button>
+          <button type="button" class="esp-ver" data-f="1" aria-label="Ver as fotografias da esplanada"><img src="img/espaco-esplanada-entrada.jpg" srcset="img/espaco-esplanada-entrada-480.jpg 480w, img/espaco-esplanada-entrada-800.jpg 800w, img/espaco-esplanada-entrada.jpg 1086w" sizes="(max-width:1000px) 100vw, 380px" alt="Esplanada à entrada do restaurante, com mesas de madeira e o letreiro Requinte" loading="lazy" width="1086" height="1448"></button>
           <h3>Esplanada</h3>
           <p>Mesas altas e baixas à sombra do ripado de madeira, viradas para a praia. É o sítio certo para um almoço ao sol ou para um copo ao fim da tarde.</p>
         </li>
         <li>
-          <button type="button" class="esp-ver" data-f="4" aria-label="Ver as fotografias da sala interior"><img src="img/espaco-sala-bar.jpg" alt="Sala interior do restaurante, com cadeiras amarelas e o bar ao fundo" loading="lazy" width="1448" height="1086" style="object-position:62% 50%"></button>
+          <button type="button" class="esp-ver" data-f="4" aria-label="Ver as fotografias da sala interior"><img src="img/espaco-sala-bar.jpg" srcset="img/espaco-sala-bar-480.jpg 480w, img/espaco-sala-bar-800.jpg 800w, img/espaco-sala-bar.jpg 1448w" sizes="(max-width:1000px) 100vw, 380px" alt="Sala interior do restaurante, com cadeiras amarelas e o bar ao fundo" loading="lazy" width="1448" height="1086" style="object-position:62% 50%"></button>
           <h3>Sala interior</h3>
           <p>Ampla e luminosa, com o bar ao fundo. Uma boa escolha para os dias de vento ou de chuva e para grupos maiores.</p>
         </li>
         <li>
-          <button type="button" class="esp-ver" data-f="6" aria-label="Ver a fotografia da sala VIP"><img src="img/espaco-sala-vip.jpg" alt="Sala VIP climatizada, com sofá, mesas postas e a garrafeira iluminada" loading="lazy" width="1200" height="1600" style="object-position:50% 70%"></button>
+          <button type="button" class="esp-ver" data-f="6" aria-label="Ver a fotografia da sala VIP"><img src="img/espaco-sala-vip.jpg" srcset="img/espaco-sala-vip-480.jpg 480w, img/espaco-sala-vip-800.jpg 800w, img/espaco-sala-vip.jpg 1200w" sizes="(max-width:1000px) 100vw, 380px" alt="Sala VIP climatizada, com sofá, mesas postas e a garrafeira iluminada" loading="lazy" width="1200" height="1600" style="object-position:50% 70%"></button>
           <h3>Sala VIP</h3>
           <p>Climatizada, com a garrafeira à vista, para grupos até 30 pessoas: almoços de empresa, aniversários e jantares de família. <a href="tel:+258857511629">Reservar a sala</a></p>
         </li>
@@ -392,7 +441,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   <section class="clube" id="clube">
     <div class="larg">
       <div>
-        <div class="emblema"><img src="img/logo-cnb.jpg" alt="Clube Náutico da Beira" width="287" height="360" loading="lazy"></div>
+        <div class="emblema"><img src="img/logo-cnb-184.jpg" alt="Clube Náutico da Beira" width="146" height="184" loading="lazy"></div>
         <h2>No Clube Náutico da Beira</h2>
         <p>O restaurante fica dentro do Clube Náutico da Beira, um clube com mais de 50 anos de história junto ao mar. Reconstruído depois do ciclone Idai, em 2019, o clube oferece hoje pesca desportiva, natação, ténis e taekwondo, e tem uma piscina.</p>
         <p><a href="https://clubenautico.co.mz/" target="_blank" rel="noopener">Visitar o site do Clube Náutico</a></p>
@@ -481,6 +530,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   var ESCONDER = new Date("2027-01-03T00:00:00+02:00").getTime();
   var SLUGS = ["reveillon-clube-nautico", "clube-n-utico---praia-rampa-pesca"];
   var rev = document.getElementById("reveillon");
+  var ARTE = { "reveillon-clube-nautico": "img/arte-requinte-reveillon.jpg", "clube-n-utico---praia-rampa-pesca": "img/arte-reveillon-praia.jpg" };
   function diasAte31() {
     var hoje = new Date(AGORA).toLocaleDateString("en-CA", { timeZone: "Africa/Maputo" }).split("-");
     return Math.round((Date.UTC(2026, 11, 31) - Date.UTC(+hoje[0], +hoje[1] - 1, +hoje[2])) / 86400000);
@@ -497,9 +547,9 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     if (mesa) nota += " Mesas de " + Math.min.apply(null, mesa.multiplos) + " a " + Math.max.apply(null, mesa.multiplos) + " pessoas desde " + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + ".";
     return "<b>" + tit + "</b>" + (nota ? "<span>" + esc(nota.trim()) + "</span>" : "");
   }
-  function reveillon(eventos) {
-    if (AGORA >= ESCONDER) { rev.remove(); return; }
-    rev.hidden = false;
+  var vendaAberta = AGORA < FIM_VENDA;
+  function revFase() {
+    if (!rev) return;
     if (AGORA >= DEPOIS_DA_FESTA) {
       document.getElementById("rev-tit").textContent = "Feliz 2027";
       document.getElementById("rev-data").textContent = "Obrigado por terem entrado no novo ano connosco";
@@ -507,25 +557,54 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       document.getElementById("rev-cartoes").remove(); document.getElementById("rev-nota").remove();
       return;
     }
-    var porSlug = {}; (eventos || []).forEach(function (e) { porSlug[e.slug] = e; });
-    var fim = FIM_VENDA; SLUGS.forEach(function (s) { if (porSlug[s] && porSlug[s].venda_online_ate) fim = Math.min(fim, new Date(porSlug[s].venda_online_ate).getTime()); });
-    var aberta = AGORA < fim;
     var n = diasAte31(), c = document.getElementById("contagem");
     if (n >= 0) { c.textContent = n === 0 ? "É hoje" : n === 1 ? "Falta 1 dia" : "Faltam " + n + " dias"; c.hidden = false; }
-    document.querySelectorAll("[data-preco]").forEach(function (el) {
-      var ev = porSlug[el.dataset.preco], extra = el.innerHTML;
-      if (!aberta) { el.innerHTML = "<span>A venda online terminou. Informações: 84 626 2054.</span>"; return; }
-      var h = ev ? precoHtml(ev) : ""; if (h) el.innerHTML = h + extra;
+    if (!vendaAberta) fecharVenda();
+  }
+  function fecharVenda() {
+    vendaAberta = false;
+    document.querySelectorAll("[data-preco]").forEach(function (el) { el.innerHTML = "<span>A venda online terminou. Informações: 84 626 2054.</span>"; });
+    document.querySelectorAll("[data-comprar]").forEach(function (a) { a.remove(); });
+    var nota = document.getElementById("rev-nota"); if (nota) nota.innerHTML = 'Informações: <a href="tel:+258846262054">84 626 2054</a>.';
+    var av = document.getElementById("aviso-rev"); if (av) av.remove();
+  }
+  // dados estruturados dos eventos, para o Google mostrar data, local e preço nas pesquisas
+  function eventosGoogle(eventos) {
+    var lista = (eventos || []).filter(function (e) { return e && e.slug && e.inicio_em; }).map(function (e) {
+      var url = "https://bilhetes.requinte.co.mz/comprar/?e=" + encodeURIComponent(e.slug);
+      var img = e.imagem_url || (ARTE[e.slug] ? "https://requinte.co.mz/" + ARTE[e.slug] : "https://requinte.co.mz/img/partilha.jpg");
+      var ofertas = (e.precos || []).filter(function (p) { return p.preco > 0 && p.venda_aberta !== false; }).map(function (p) {
+        var mesa = p.multiplos && p.multiplos.length ? Math.min.apply(null, p.multiplos) : 0;
+        var o = { "@type": "Offer", name: mesa ? p.nome + ", mesa de " + mesa + " pessoas" : p.nome, price: mesa ? p.preco * mesa : p.preco, priceCurrency: "MZN", url: url, availability: "https://schema.org/" + ((p.disponivel == null || p.disponivel > 0) ? "InStock" : "SoldOut") };
+        var ate = p.lote_termina_em || e.venda_online_ate; if (ate) o.validThrough = ate;        return o;
+      });
+      var ev = { "@context": "https://schema.org", "@type": "Event", name: e.nome, startDate: e.inicio_em, eventStatus: "https://schema.org/EventScheduled",
+        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+        location: { "@type": "Place", name: e.local || "Clube Náutico da Beira", address: { "@type": "PostalAddress", streetAddress: "Clube Náutico da Beira", addressLocality: "Beira", addressCountry: "MZ" } },
+        image: [img], description: e.resumo || "", url: url,
+        organizer: { "@type": "Organization", name: "Requinte Wine Restaurante", url: "https://requinte.co.mz/" } };
+      if (e.portas_em && e.portas_em !== e.inicio_em) ev.doorTime = e.portas_em;
+      if (ofertas.length) ev.offers = ofertas;
+      return ev;
     });
-    if (!aberta) { document.querySelectorAll("[data-comprar]").forEach(function (a) { a.remove(); }); document.getElementById("rev-nota").innerHTML = 'Informações: <a href="tel:+258846262054">84 626 2054</a>.'; return; }
-    // faixa no topo, enquanto a venda está aberta
+    if (!lista.length) return;
+    var sc = document.createElement("script"); sc.type = "application/ld+json"; sc.textContent = JSON.stringify(lista.length === 1 ? lista[0] : lista);
+    document.head.appendChild(sc);
+  }
+  function revDados(eventos) {
+    eventosGoogle(eventos);
+    if (!rev || AGORA >= DEPOIS_DA_FESTA) return;
+    var porSlug = {}; (eventos || []).forEach(function (e) { porSlug[e.slug] = e; });
+    var fim = FIM_VENDA; SLUGS.forEach(function (s) { if (porSlug[s] && porSlug[s].venda_online_ate) fim = Math.min(fim, new Date(porSlug[s].venda_online_ate).getTime()); });
+    if (AGORA >= fim) { if (vendaAberta) fecharVenda(); return; }
+    document.querySelectorAll("[data-preco]").forEach(function (el) {
+      var ev = porSlug[el.dataset.preco], h = ev ? precoHtml(ev) : ""; if (h) el.innerHTML = h + el.innerHTML;
+    });
     var bf = SLUGS.map(function (s) { return porSlug[s]; }).filter(Boolean).map(function (e) { return (e.precos || []).filter(function (p) { return /^black friday/i.test(p.lote || "") && p.lote_termina_em && p.venda_aberta !== false; })[0]; }).filter(Boolean)[0];
-    document.getElementById("aviso-txt").textContent = "Réveillon no Clube Náutico, 31 de Dezembro." + (bf ? " Preços Black Friday até " + dia(bf.lote_termina_em) + "." : " Bilhetes à venda.");
-    document.getElementById("aviso-rev").hidden = false;
+    var av = document.getElementById("aviso-txt"); if (av && bf) av.textContent = "Réveillon no Clube Náutico, 31 de Dezembro. Preços Black Friday até " + dia(bf.lote_termina_em) + ".";
   }
 
   // ---------- panfletos dos eventos actuais ----------
-  var ARTE = { "reveillon-clube-nautico": "img/arte-requinte-reveillon.jpg", "clube-n-utico---praia-rampa-pesca": "img/arte-reveillon-praia.jpg" };
   function quando(p) {
     if (!p.bilhetes) return p.quando_texto || "";
     var x = partes(p.inicio); return DIAS[x.ds] + ", " + x.d + " de " + MESES[x.m - 1] + ", " + (p.portas && p.portas !== p.inicio ? "portas às " + hora(p.portas) : "às " + hora(p.inicio));
@@ -593,9 +672,45 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     document.getElementById("fotografias").hidden = false; document.getElementById("nav-fotos").hidden = false;
   }
 
-  if (AGORA < ESCONDER) pedir("fn_eventos_publicos").then(reveillon, function () { reveillon([]); }); else rev.remove();
+  revFase();
+  pedir("fn_eventos_publicos").then(revDados, function () {});
   pedir("fn_panfletos_site").then(panfletos, function () { panfletos([]); });
   pedir("fn_fotos_site").then(galeria, function () {});
+})();
+</script>
+<script>
+// contagem de visitas, sem cookies e sem guardar o endereço IP: página, origem da visita e cliques em telefone, bilhetes, menu e redes
+(function () {
+  try {
+    if (navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent)) return;
+    var END = "https://kbyjspzkcvsurzpypfum.supabase.co/rest/v1/rpc/fn_site_registar", K = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtieWpzcHprY3ZzdXJ6cHlwZnVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM1MjI5ODksImV4cCI6MjEwOTA5ODk4OX0.cd5yrY8yBX7uJmLRzAhzXqf51JZmElqt3YCBs43Fq70";
+    var q = new URLSearchParams(location.search), ses = "";
+    try { ses = sessionStorage.getItem("rq_ses") || ""; if (!ses) { ses = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); sessionStorage.setItem("rq_ses", ses); } } catch (e) { ses = "t" + Math.random().toString(36).slice(2, 12); }
+    var ori = ""; try { if (document.referrer) { var h = new URL(document.referrer).hostname; if (h !== location.hostname) ori = h; } } catch (e) {}
+    var base = { pg: location.pathname, r: ori, us: q.get("utm_source") || "", um: q.get("utm_medium") || "", uc: q.get("utm_campaign") || "", s: ses,
+      d: window.matchMedia && matchMedia("(max-width: 760px)").matches ? "m" : "c", l: (navigator.language || "").slice(0, 5) };
+    var envia = function (t, a) {
+      var b = { t: t, a: a || "" }; for (var k in base) b[k] = base[k];
+      try { fetch(END, { method: "POST", keepalive: true, headers: { apikey: K, Authorization: "Bearer " + K, "Content-Type": "application/json" }, body: JSON.stringify({ p: b }) }).catch(function () {}); } catch (e) {}
+    };
+    envia("v");
+    document.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a[href]") : null; if (!a) return;
+      var h = a.getAttribute("href") || "", alvo = "";
+      if (/^tel:\+?258857511629/.test(h)) alvo = "tel-reservas";
+      else if (/^tel:\+?258846262054/.test(h)) alvo = "tel-eventos";
+      else if (/^tel:/.test(h)) alvo = "tel";
+      else if (/^mailto:/.test(h)) alvo = "email";
+      else if (/bilhetes\.requinte\.co\.mz/.test(h)) alvo = "bilhetes";
+      else if (/instagram\.com/.test(h)) alvo = "instagram";
+      else if (/facebook\.com/.test(h)) alvo = "facebook";
+      else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(h)) alvo = "mapa";
+      else if (/wa\.me|whatsapp\.com/.test(h)) alvo = "whatsapp";
+      else if (/clubenautico\.co\.mz/.test(h)) alvo = "clube";
+      else if (/(^|\/)menu\/?$/.test(h)) alvo = "menu";
+      if (alvo) envia("c", alvo);
+    }, true);
+  } catch (e) {}
 })();
 </script>
 </body>
