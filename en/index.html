@@ -34,7 +34,7 @@
   "@id": "https://requinte.co.mz/#restaurante",
   "name": "Requinte Wine Restaurante",
   "alternateName": ["Requinte", "Restaurante do Clube Náutico da Beira"],
-  "description": "Restaurant at Clube Náutico da Beira, with a terrace facing the sea, an indoor dining room and an air-conditioned VIP room for groups of up to 30. Seafood, grills, pizzas and a list of more than 60 wines and sparkling wines. Open every day, from breakfast to dinner, with delivery and catering for companies and events.",
+  "description": "Restaurant at Clube Náutico da Beira, with a terrace facing the sea, an indoor dining room and an air-conditioned VIP room for groups of up to 30. Seafood, grills, pizzas and a list of more than 60 wines and sparkling wines. Open every day from 8 am to midnight, with delivery and catering for companies and events.",
   "url": "https://requinte.co.mz/en/",
   "logo": "https://requinte.co.mz/img/logo-requinte.png",
   "image": [
@@ -58,6 +58,7 @@
   "priceRange": "$$",
   "currenciesAccepted": "MZN",
   "acceptsReservations": true,
+  "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "08:00", "closes": "23:59" }],
   "menu": "https://requinte.co.mz/en/menu/",
   "hasMenu": "https://requinte.co.mz/en/menu/",
   "containedInPlace": { "@type": "SportsClub", "name": "Clube Náutico da Beira", "url": "https://clubenautico.co.mz/" },
@@ -325,6 +326,17 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   .v-ant,.v-seg{top:auto;bottom:14px;margin-top:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.wa{position:fixed;right:16px;bottom:16px;z-index:40;display:inline-flex;align-items:center;gap:8px;padding:14px;border-radius:999px;background:#25d366;color:#0b3d1f;font-weight:700;font-size:.95rem;line-height:1;text-decoration:none;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+.wa svg{width:24px;height:24px;flex:none}
+.wa:hover{background:#1fbf5a}
+.wa:focus-visible{outline:3px solid var(--castanho);outline-offset:3px}
+.wa span{display:none}
+@media (min-width:1400px){.wa{padding:12px 18px 12px 14px}.wa span{display:inline}}
+@media (max-width:560px){.rodape{padding-bottom:88px}}
+@media print{.wa{display:none}}
+.rev .btn.sec{color:var(--champanhe);box-shadow:inset 0 0 0 2px rgba(232,211,166,.6)}
+.rev .btn.sec:hover{background:rgba(232,211,166,.08)}
+.rev-tudo{margin-top:18px}
 </style>
 </head>
 <body>
@@ -403,6 +415,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
         </article>
       </div>
       <p class="rev-nota" id="rev-nota">Online sales until 30 December at 23:59. Tickets are sent by WhatsApp. Information: <a href="tel:+258846262054">84 626 2054</a>.</p>
+      <a class="btn sec rev-tudo" href="reveillon/">Programme, prices and FAQ</a>
     </div>
   </section>
   <script>(function(){var m=location.search.match(/[?&]agora=([^&]+)/),t=m?new Date(decodeURIComponent(m[1])).getTime():Date.now();if(t>=new Date("2027-01-03T00:00:00+02:00").getTime()){var e=document.getElementById("reveillon");e.parentNode.removeChild(e);}})();</script>
@@ -411,11 +424,12 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     <div class="larg duas">
       <div>
         <h2>The restaurant</h2>
-        <p>We are open every day, from breakfast to dinner, with tables on the terrace and in the indoor dining room, and a VIP room for groups.</p>
+        <p>We are open every day from 8 am to midnight, with tables on the terrace and in the indoor dining room, and a VIP room for groups.</p>
         <p>The wine list has wines and sparkling wines from many regions and at many prices, served by the bottle and some by the glass.</p>
         <p>We also deliver, and we cater for companies and events. To book a table or place an order, just call us.</p>
         <p>If anything is not to your liking during your visit, please speak to the duty supervisor.</p>
         <ul class="factos">
+          <li><span>Opening hours</span><span>Every day, 8 am to midnight</span></li>
           <li><span>Bookings and delivery</span><a href="tel:+258857511629">85 751 1629</a></li>
           <li><span>Where</span><a href="https://www.google.com/maps/place/?q=place_id:ChIJ9y6JsQ9AKh8R-BHwmpiaZTs" target="_blank" rel="noopener">See on the map</a></li>
           <li><span>Guest reviews</span><span class="lig"><a href="https://g.page/r/CfgR8JqYmmU7EBM/review" target="_blank" rel="noopener">Google</a> and <a href="https://www.tripadvisor.com/Restaurant_Review-g298353-d2418050-Reviews-Clube_Nautico-Beira_Sofala_Province.html" target="_blank" rel="noopener">Tripadvisor</a></span></li>
@@ -518,8 +532,8 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     <div class="larg">
       <h2>Contact</h2>
       <div class="grelha">
-        <div><h3>Bookings and delivery</h3><a class="grande" href="tel:+258857511629">+258 85 751 1629</a><p>Restaurant, every day.</p></div>
-        <div><h3>Events and tickets</h3><a class="grande" href="tel:+258846262054">+258 84 626 2054</a><p><a href="https://bilhetes.requinte.co.mz/">bilhetes.requinte.co.mz</a></p></div>
+        <div><h3>Bookings and delivery</h3><a class="grande" href="tel:+258857511629">+258 85 751 1629</a><p>Restaurant, every day, 8 am to midnight.</p></div>
+        <div><h3>Events and tickets</h3><a class="grande" href="tel:+258846262054">+258 84 626 2054</a><p><a href="https://wa.me/258846262054?text=Hello%2C%20I%20would%20like%20some%20information." target="_blank" rel="noopener">WhatsApp</a> and <a href="https://bilhetes.requinte.co.mz/">bilhetes.requinte.co.mz</a></p></div>
         <div><h3>Email and address</h3><a class="grande" href="mailto:requinte.moz@gmail.com" style="font-size:1.25rem">requinte.moz@gmail.com</a><p>Clube Náutico da Beira, Beira, Mozambique.</p></div>
       </div>
       <div class="seguir">
@@ -547,6 +561,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     </span>
   </div>
 </footer>
+<a class="wa" href="https://wa.me/258846262054?text=Hello%2C%20I%20would%20like%20some%20information." target="_blank" rel="noopener" aria-label="WhatsApp: +258 84 626 2054"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a>
 
 <dialog class="visor" id="visor" aria-label="Photos">
   <figure><img id="v-img" alt=""><figcaption><b id="v-tit"></b><span id="v-cont"></span></figcaption></figure>
@@ -593,14 +608,19 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     return Math.round((Date.UTC(2026, 11, 31) - Date.UTC(+hoje[0], +hoje[1] - 1, +hoje[2])) / 86400000);
   }
   function precoHtml(ev) {
-    var ps = (ev.precos || []).filter(function (p) { return p.preco > 0 && p.venda_aberta !== false && !(p.multiplos && p.multiplos.length) && p.idade_max == null; });
-    if (!ps.length) return "";
+    var todos = (ev.precos || []).filter(function (p) { return p.preco > 0 && p.venda_aberta !== false && !(p.multiplos && p.multiplos.length) && p.idade_max == null; });
+    var ps = todos.filter(function (p) { return p.disponivel !== 0; });
+    var mesa = (ev.precos || []).filter(function (x) { return x.multiplos && x.multiplos.length && x.preco > 0 && x.disponivel !== 0; })[0];
+    if (!ps.length) {
+      if (!todos.length) return "";
+      var txt = mesa ? T("Ainda há mesas de ", "Tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas, desde ", " people are still available, from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + "." : "";
+      return "<b>" + T("Bilhetes individuais esgotados", "Individual tickets sold out") + "</b>" + (txt ? "<span>" + esc(txt) + "</span>" : "");
+    }
     ps.sort(function (a, b) { return a.preco - b.preco; }); var p = ps[0];
     var tit = ps.length === 1 ? esc(nm(p.nome)) + ": " + mt(p.preco) : T("Desde ", "From ") + mt(p.preco);
     var nota = "";
     if (p.lote_termina_em) nota = (/^black friday/i.test(p.lote || "") ? T("Preço Black Friday", "Black Friday price") : T("Preço válido", "Price valid")) + T(" até ", " until ") + dia(p.lote_termina_em) + ".";
     if (ps.length === 1 && p.proximo_preco) nota += T(" Depois, ", " After that, ") + mt(p.proximo_preco) + ".";
-    var mesa = (ev.precos || []).filter(function (x) { return x.multiplos && x.multiplos.length && x.preco > 0; })[0];
     if (mesa) nota += T(" Mesas de ", " Tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas desde ", " people from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + ".";
     return "<b>" + tit + "</b>" + (nota ? "<span>" + esc(nota.trim()) + "</span>" : "");
   }

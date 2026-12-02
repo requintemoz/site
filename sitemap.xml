@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://requinte.co.mz/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt" href="https://requinte.co.mz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://requinte.co.mz/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://requinte.co.mz/en/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt" href="https://requinte.co.mz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://requinte.co.mz/"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://requinte.co.mz/menu/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt" href="https://requinte.co.mz/menu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/menu/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://requinte.co.mz/zh/menu/"/>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://requinte.co.mz/en/menu/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt" href="https://requinte.co.mz/menu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/menu/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://requinte.co.mz/zh/menu/"/>
@@ -38,10 +38,26 @@
   </url>
   <url>
     <loc>https://requinte.co.mz/zh/menu/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt" href="https://requinte.co.mz/menu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/menu/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://requinte.co.mz/zh/menu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://requinte.co.mz/menu/"/>
+  </url>
+  <url>
+    <loc>https://requinte.co.mz/reveillon/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://requinte.co.mz/reveillon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/reveillon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://requinte.co.mz/reveillon/"/>
+    <image:image><image:loc>https://requinte.co.mz/img/cartaz-reveillon-praia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://requinte.co.mz/en/reveillon/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://requinte.co.mz/reveillon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/reveillon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://requinte.co.mz/reveillon/"/>
+    <image:image><image:loc>https://requinte.co.mz/img/cartaz-reveillon-praia.jpg</image:loc></image:image>
   </url>
 </urlset>
