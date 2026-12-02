@@ -6,6 +6,9 @@
 <title>Requinte | Restaurante na Beira, em frente ao mar</title>
 <meta name="description" content="Restaurante no Clube Náutico da Beira, com esplanada em frente ao mar. Marisco, grelhados, pizzas e mais de 60 vinhos. Reservas e entregas: 85 751 1629.">
 <link rel="canonical" href="https://requinte.co.mz/">
+<link rel="alternate" hreflang="pt" href="https://requinte.co.mz/">
+<link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/">
+<link rel="alternate" hreflang="x-default" href="https://requinte.co.mz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Requinte Wine Restaurante">
 <meta property="og:locale" content="pt_MZ">
@@ -30,7 +33,7 @@
   "@id": "https://requinte.co.mz/#restaurante",
   "name": "Requinte Wine Restaurante",
   "alternateName": ["Requinte", "Restaurante do Clube Náutico da Beira"],
-  "description": "Restaurante no Clube Náutico da Beira, com esplanada em frente ao mar, sala interior e sala VIP climatizada para grupos até 30 pessoas. Marisco, grelhados, pizzas e uma carta com mais de 60 vinhos e espumantes. Aberto todos os dias, com entregas.",
+  "description": "Restaurante no Clube Náutico da Beira, com esplanada em frente ao mar, sala interior e sala VIP climatizada para grupos até 30 pessoas. Marisco, grelhados, pizzas e uma carta com mais de 60 vinhos e espumantes. Aberto todos os dias, do pequeno-almoço ao jantar, com entregas e catering para empresas e eventos.",
   "url": "https://requinte.co.mz/",
   "logo": "https://requinte.co.mz/img/logo-requinte.png",
   "image": [
@@ -59,7 +62,9 @@
   "containedInPlace": { "@type": "SportsClub", "name": "Clube Náutico da Beira", "url": "https://clubenautico.co.mz/" },
   "sameAs": [
     "https://www.instagram.com/requintegroup/",
-    "https://www.facebook.com/profile.php?id=61577727187553"
+    "https://www.facebook.com/profile.php?id=61577727187553",
+    "https://www.tripadvisor.com/Restaurant_Review-g298353-d2418050-Reviews-Clube_Nautico-Beira_Sofala_Province.html",
+    "https://www.google.com/maps/place/?q=place_id:ChIJ9y6JsQ9AKh8R-BHwmpiaZTs"
   ]
 }
 </script>
@@ -100,11 +105,21 @@ section{scroll-margin-top:20px}
 .aviso-rev a{font-weight:700;color:#fff;text-underline-offset:3px}
 
 .topo{border-bottom:1px solid var(--linha);background:#fff}
-.topo .larg{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:12px;padding-bottom:12px}
+.topo .larg{display:flex;align-items:center;justify-content:flex-start;gap:20px 28px;padding-top:12px;padding-bottom:12px}
 .topo img{height:58px;width:auto}
 .nav{display:flex;gap:28px;font-weight:600;font-stretch:90%}
 .nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover{border-color:var(--castanho)}
+.topo .larg > a:first-child{order:0}
+.nav{order:1;margin-left:auto}
+.linguas{order:2;display:flex;gap:6px;flex:none}
+.linguas a{font-size:.82rem;font-weight:700;letter-spacing:.02em;padding:5px 10px;border:1px solid var(--linha);border-radius:999px;text-decoration:none;color:var(--cinza);line-height:1.2}
+.linguas a:hover{border-color:var(--castanho);color:var(--castanho)}
+.linguas a[aria-current]{background:var(--castanho);border-color:var(--castanho);color:#fff}
+.sug-lingua{background:var(--papel);border-bottom:1px solid var(--linha);font-size:.93rem}
+.sug-lingua .larg{display:flex;gap:6px 16px;align-items:center;justify-content:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.sug-lingua a{font-weight:700;color:var(--castanho)}
+.sug-lingua button{border:0;background:none;cursor:pointer;color:var(--cinza);font-size:1.2rem;line-height:1;padding:2px 6px}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border-radius:4px;font-weight:700;text-decoration:none;background:var(--castanho);color:#fff;border:0;cursor:pointer;transition:background-color .15s}
 .btn:hover{background:var(--castanho-esc)}
@@ -256,6 +271,18 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
 .redes a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
 .redes a:hover{color:var(--castanho)}
 .redes svg{width:18px;height:18px}
+.redes{flex-wrap:wrap;gap:12px 22px}
+.factos .lig{font-weight:700;white-space:nowrap}
+.factos .lig a{text-underline-offset:3px;text-decoration:underline}
+.seguir{margin-top:56px;padding-top:36px;border-top:1px solid var(--linha)}
+.seguir h3{font-family:var(--serif);font-weight:500;font-size:1.7rem;color:var(--castanho);margin:0 0 6px}
+.seguir > p{margin:0 0 22px;color:var(--cinza)}
+.redes-grandes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.redes-grandes a{display:flex;align-items:center;gap:14px;min-height:72px;padding:14px 18px;border:1px solid var(--linha);border-radius:8px;text-decoration:none;background:#fff;transition:border-color .15s}
+.redes-grandes a:hover{border-color:var(--castanho)}
+.redes-grandes svg{width:28px;height:28px;flex:none;color:var(--castanho)}
+.redes-grandes b{display:block;font-weight:700}
+.redes-grandes small{display:block;color:var(--cinza);font-size:.88rem;line-height:1.3}
 
 @media (max-width:1000px){
   .abre{grid-template-columns:1fr;min-height:0}
@@ -269,8 +296,10 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   .panfletos{grid-template-columns:repeat(2,minmax(0,1fr))}
   .albuns{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}
   .grelha{grid-template-columns:1fr;gap:28px}
+  .redes-grandes{grid-template-columns:repeat(2,minmax(0,1fr))}
   .topo .larg{flex-wrap:wrap;gap:6px 20px}
-  .nav{order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:.95rem}
+  .nav{order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:.95rem;margin-left:0}
+  .linguas{margin-left:auto}
   .nav::-webkit-scrollbar{display:none}
   .rev .larg,.mesa .duas,.eventos .larg,.clube .larg,.adega .larg,.fotografias .larg,.contactos .larg{padding-top:60px;padding-bottom:60px}
   .mesa .duas{gap:36px}
@@ -288,6 +317,8 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   .rev-cartao .btn{align-self:stretch}
   .rev-cartao .corpo{padding:22px 20px 24px}
   .panfletos,.albuns{grid-template-columns:1fr}
+  .redes-grandes{grid-template-columns:1fr}
+  .seguir{margin-top:40px;padding-top:28px}
   .socio{padding:28px 22px}
   .visor figure{padding:60px 12px 16px}
   .v-ant,.v-seg{top:auto;bottom:14px;margin-top:0}
@@ -312,8 +343,10 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       <a href="#fotografias" id="nav-fotos" hidden>Fotografias</a>
       <a href="#contactos">Contactos</a>
     </nav>
+    <div class="linguas" role="navigation" aria-label="Língua"><a href="./" lang="pt" hreflang="pt" aria-current="true">PT</a><a href="en/" lang="en" hreflang="en">EN</a></div>
   </div>
 </header>
+<div class="sug-lingua" id="sug-lingua" hidden><div class="larg"><span id="sug-txt"></span><button type="button" id="sug-x" aria-label="Fechar">&times;</button></div></div>
 
 <main>
   <section class="abre">
@@ -377,13 +410,14 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     <div class="larg duas">
       <div>
         <h2>O restaurante</h2>
-        <p>Estamos abertos todos os dias, com mesas na esplanada e na sala interior, e uma sala VIP para grupos.</p>
+        <p>Estamos abertos todos os dias, do pequeno-almoço ao jantar, com mesas na esplanada e na sala interior, e uma sala VIP para grupos.</p>
         <p>A carta tem vinhos e espumantes de várias regiões e para vários preços, servidos à garrafa e, alguns, a copo.</p>
-        <p>Também fazemos entregas. Para reservar mesa ou encomendar, basta ligar.</p>
+        <p>Também fazemos entregas e catering para empresas e eventos. Para reservar mesa ou encomendar, basta ligar.</p>
         <p>Se alguma coisa não estiver ao seu gosto durante a visita, fale com a supervisora de turno.</p>
         <ul class="factos">
           <li><span>Reservas e entregas</span><a href="tel:+258857511629">85 751 1629</a></li>
           <li><span>Onde</span><a href="https://www.google.com/maps/place/?q=place_id:ChIJ9y6JsQ9AKh8R-BHwmpiaZTs" target="_blank" rel="noopener">Ver no mapa</a></li>
+          <li><span>Opiniões dos clientes</span><span class="lig"><a href="https://g.page/r/CfgR8JqYmmU7EBM/review" target="_blank" rel="noopener">Google</a> e <a href="https://www.tripadvisor.com/Restaurant_Review-g298353-d2418050-Reviews-Clube_Nautico-Beira_Sofala_Province.html" target="_blank" rel="noopener">Tripadvisor</a></span></li>
         </ul>
         <a class="btn ver-menu" href="menu/">Ver o menu</a>
       </div>
@@ -419,7 +453,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
         <li>
           <button type="button" class="esp-ver" data-f="6" aria-label="Ver a fotografia da sala VIP"><img src="img/espaco-sala-vip.jpg" srcset="img/espaco-sala-vip-480.jpg 480w, img/espaco-sala-vip-800.jpg 800w, img/espaco-sala-vip.jpg 1200w" sizes="(max-width:1000px) 100vw, 380px" alt="Sala VIP climatizada, com sofá, mesas postas e a garrafeira iluminada" loading="lazy" width="1200" height="1600" style="object-position:50% 70%"></button>
           <h3>Sala VIP</h3>
-          <p>Climatizada, com a garrafeira à vista, para grupos até 30 pessoas: almoços de empresa, aniversários e jantares de família. <a href="tel:+258857511629">Reservar a sala</a></p>
+          <p>Climatizada, com a garrafeira à vista, para grupos até 30 pessoas: almoços de empresa, reuniões e formações, aniversários e jantares de família. <a href="tel:+258857511629">Reservar a sala</a></p>
         </li>
       </ul>
     </div>
@@ -430,7 +464,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       <div class="ev-cab">
         <div>
           <h2>Eventos</h2>
-          <p>Jantares, festas e música ao vivo no Clube Náutico. Os bilhetes compram-se online e chegam por WhatsApp.</p>
+          <p>Jantares, festas e música ao vivo no Clube Náutico. Os bilhetes compram-se online e chegam por WhatsApp. As novidades saem primeiro no <a href="https://www.instagram.com/requintegroup/" target="_blank" rel="noopener">Instagram</a> e no <a href="https://www.facebook.com/profile.php?id=61577727187553" target="_blank" rel="noopener">Facebook</a>.</p>
         </div>
         <a class="btn sec" href="https://bilhetes.requinte.co.mz/">Todos os bilhetes</a>
       </div>
@@ -487,6 +521,16 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
         <div><h3>Eventos e bilhetes</h3><a class="grande" href="tel:+258846262054">84 626 2054</a><p><a href="https://bilhetes.requinte.co.mz/">bilhetes.requinte.co.mz</a></p></div>
         <div><h3>Email e morada</h3><a class="grande" href="mailto:requinte.moz@gmail.com" style="font-size:1.25rem">requinte.moz@gmail.com</a><p>Clube Náutico da Beira, Beira, Moçambique.</p></div>
       </div>
+      <div class="seguir">
+        <h3>Siga-nos e deixe a sua opinião</h3>
+        <p>Fotografias, eventos e novidades nas redes. Depois da visita, a sua opinião ajuda outras pessoas a conhecer-nos.</p>
+        <ul class="redes-grandes">
+          <li><a href="https://www.instagram.com/requintegroup/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span><b>Instagram</b><small>@requintegroup</small></span></a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61577727187553" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg><span><b>Facebook</b><small>Requinte Wine Restaurante</small></span></a></li>
+          <li><a href="https://www.tripadvisor.com/Restaurant_Review-g298353-d2418050-Reviews-Clube_Nautico-Beira_Sofala_Province.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="13" r="4"/><circle cx="17" cy="13" r="4"/><circle cx="7" cy="13" r="1.2" fill="currentColor" stroke="none"/><circle cx="17" cy="13" r="1.2" fill="currentColor" stroke="none"/><path d="M3 8.5c2.6-2.4 5.6-3.5 9-3.5s6.4 1.1 9 3.5M12 16.5l-1.6 1.8M12 16.5l1.6 1.8"/></svg><span><b>Tripadvisor</b><small>Ver as opiniões e avaliar</small></span></a></li>
+          <li><a href="https://g.page/r/CfgR8JqYmmU7EBM/review" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span><b>Google</b><small>Avaliar a sua visita</small></span></a></li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
@@ -497,6 +541,8 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     <span class="redes">
       <a href="https://www.instagram.com/requintegroup/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
       <a href="https://www.facebook.com/profile.php?id=61577727187553" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg>Facebook</a>
+      <a href="https://www.tripadvisor.com/Restaurant_Review-g298353-d2418050-Reviews-Clube_Nautico-Beira_Sofala_Province.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="13" r="4"/><circle cx="17" cy="13" r="4"/><circle cx="7" cy="13" r="1.2" fill="currentColor" stroke="none"/><circle cx="17" cy="13" r="1.2" fill="currentColor" stroke="none"/><path d="M3 8.5c2.6-2.4 5.6-3.5 9-3.5s6.4 1.1 9 3.5M12 16.5l-1.6 1.8M12 16.5l1.6 1.8"/></svg>Tripadvisor</a>
+      <a href="https://www.google.com/maps/place/?q=place_id:ChIJ9y6JsQ9AKh8R-BHwmpiaZTs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Google</a>
     </span>
   </div>
 </footer>
@@ -513,13 +559,23 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   "use strict";
   var API = "https://kbyjspzkcvsurzpypfum.supabase.co/rest/v1/rpc/";
   var CHAVE = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtieWpzcHprY3ZzdXJ6cHlwZnVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM1MjI5ODksImV4cCI6MjEwOTA5ODk4OX0.cd5yrY8yBX7uJmLRzAhzXqf51JZmElqt3YCBs43Fq70"; // chave pública, a mesma da página dos bilhetes
-  var MESES = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
-  var DIAS = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
+  var EN = document.documentElement.lang === "en"; // a mesma página serve /en/ (inglês)
+  function T(pt, en) { return EN ? en : pt; }
+  var MESES = EN ? ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"] : ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
+  var DIAS = EN ? ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] : ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
+  // nomes que vêm do sistema dos bilhetes só em português
+  var EN_NOMES = { "Adulto": "Adult", "Normal": "Standard", "VIP": "VIP", "Comprar bilhetes": "Buy tickets", "Ver no Instagram": "See on Instagram", "Saber mais": "Find out more",
+    "Restaurante do Clube Náutico da Beira": "Clube Náutico da Beira restaurant", "Clube Náutico da Beira, praia da rampa de pesca": "Clube Náutico da Beira, beach by the fishing ramp",
+    "Réveillon na Praia do Clube Náutico (Rampa)": "New Year's Eve on the Beach at Clube Náutico (Rampa)",
+    "Menor (13 a 17 anos)": "Teenager (13 to 17)", "Criança (4 a 12 anos)": "Child (4 to 12)", "Criança até 3 anos (gratuito)": "Child up to 3 (free)", "Reserva de mesa (com consumo incluído)": "Table booking (with drinks and food credit)" };
+  var EN_RESUMO = { "reveillon-clube-nautico": "New Year's Eve at Requinte Wine Restaurante, Clube Náutico da Beira: welcome drink and photo session on arrival, buffet dinner with live music, fireworks at midnight and a party with DJs until dawn.",
+    "clube-n-utico---praia-rampa-pesca": "New Year's Eve on the beach by the fishing ramp at Clube Náutico da Beira, with DJs from South Africa and Mozambique." };
+  function nm(s) { return EN && EN_NOMES[s] ? EN_NOMES[s] : s; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function mt(v) { return String(Math.round(Number(v) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " MT"; }
+  function mt(v) { return String(Math.round(Number(v) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, EN ? "," : ".") + " MT"; }
   function partes(iso) { var d = new Date(iso); var p = d.toLocaleDateString("en-CA", { timeZone: "Africa/Maputo" }).split("-"); var h = d.toLocaleTimeString("en-GB", { timeZone: "Africa/Maputo", hour: "2-digit", minute: "2-digit" }); return { a: p[0], m: Number(p[1]), d: Number(p[2]), h: h, ds: new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay() }; }
-  function dia(iso) { var p = partes(iso); return p.d + " de " + MESES[p.m - 1]; }
-  function hora(iso) { var h = partes(iso).h.split(":"); return Number(h[0]) + "h" + (h[1] !== "00" ? h[1] : ""); }
+  function dia(iso) { var p = partes(iso); return p.d + T(" de ", " ") + MESES[p.m - 1]; }
+  function hora(iso) { var h = partes(iso).h.split(":"); return EN ? h[0] + ":" + h[1] : Number(h[0]) + "h" + (h[1] !== "00" ? h[1] : ""); }
   function pedir(fn) { return fetch(API + fn, { method: "POST", headers: { apikey: CHAVE, Authorization: "Bearer " + CHAVE, "Content-Type": "application/json" }, body: "{}" }).then(function (r) { return r.ok ? r.json() : []; }); }
 
   // ---------- Réveillon: aparece até 2 de Janeiro; a 3 de Janeiro desaparece ----------
@@ -530,7 +586,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   var ESCONDER = new Date("2027-01-03T00:00:00+02:00").getTime();
   var SLUGS = ["reveillon-clube-nautico", "clube-n-utico---praia-rampa-pesca"];
   var rev = document.getElementById("reveillon");
-  var ARTE = { "reveillon-clube-nautico": "img/arte-requinte-reveillon.jpg", "clube-n-utico---praia-rampa-pesca": "img/arte-reveillon-praia.jpg" };
+  var ARTE = { "reveillon-clube-nautico": "/img/arte-requinte-reveillon.jpg", "clube-n-utico---praia-rampa-pesca": "/img/arte-reveillon-praia.jpg" };
   function diasAte31() {
     var hoje = new Date(AGORA).toLocaleDateString("en-CA", { timeZone: "Africa/Maputo" }).split("-");
     return Math.round((Date.UTC(2026, 11, 31) - Date.UTC(+hoje[0], +hoje[1] - 1, +hoje[2])) / 86400000);
@@ -539,49 +595,49 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var ps = (ev.precos || []).filter(function (p) { return p.preco > 0 && p.venda_aberta !== false && !(p.multiplos && p.multiplos.length) && p.idade_max == null; });
     if (!ps.length) return "";
     ps.sort(function (a, b) { return a.preco - b.preco; }); var p = ps[0];
-    var tit = ps.length === 1 ? esc(p.nome) + ": " + mt(p.preco) : "Desde " + mt(p.preco);
+    var tit = ps.length === 1 ? esc(nm(p.nome)) + ": " + mt(p.preco) : T("Desde ", "From ") + mt(p.preco);
     var nota = "";
-    if (p.lote_termina_em) nota = (/^black friday/i.test(p.lote || "") ? "Preço Black Friday" : "Preço válido") + " até " + dia(p.lote_termina_em) + ".";
-    if (ps.length === 1 && p.proximo_preco) nota += " Depois, " + mt(p.proximo_preco) + ".";
+    if (p.lote_termina_em) nota = (/^black friday/i.test(p.lote || "") ? T("Preço Black Friday", "Black Friday price") : T("Preço válido", "Price valid")) + T(" até ", " until ") + dia(p.lote_termina_em) + ".";
+    if (ps.length === 1 && p.proximo_preco) nota += T(" Depois, ", " After that, ") + mt(p.proximo_preco) + ".";
     var mesa = (ev.precos || []).filter(function (x) { return x.multiplos && x.multiplos.length && x.preco > 0; })[0];
-    if (mesa) nota += " Mesas de " + Math.min.apply(null, mesa.multiplos) + " a " + Math.max.apply(null, mesa.multiplos) + " pessoas desde " + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + ".";
+    if (mesa) nota += T(" Mesas de ", " Tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas desde ", " people from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + ".";
     return "<b>" + tit + "</b>" + (nota ? "<span>" + esc(nota.trim()) + "</span>" : "");
   }
   var vendaAberta = AGORA < FIM_VENDA;
   function revFase() {
     if (!rev) return;
     if (AGORA >= DEPOIS_DA_FESTA) {
-      document.getElementById("rev-tit").textContent = "Feliz 2027";
-      document.getElementById("rev-data").textContent = "Obrigado por terem entrado no novo ano connosco";
-      document.getElementById("rev-intro").textContent = "Foi uma noite especial no Clube Náutico. Esperamos por si no restaurante, todos os dias, de frente para o mar.";
+      document.getElementById("rev-tit").textContent = T("Feliz 2027", "Happy 2027");
+      document.getElementById("rev-data").textContent = T("Obrigado por terem entrado no novo ano connosco", "Thank you for welcoming the new year with us");
+      document.getElementById("rev-intro").textContent = T("Foi uma noite especial no Clube Náutico. Esperamos por si no restaurante, todos os dias, de frente para o mar.", "It was a special night at Clube Náutico. We look forward to seeing you at the restaurant, every day, facing the sea.");
       document.getElementById("rev-cartoes").remove(); document.getElementById("rev-nota").remove();
       return;
     }
     var n = diasAte31(), c = document.getElementById("contagem");
-    if (n >= 0) { c.textContent = n === 0 ? "É hoje" : n === 1 ? "Falta 1 dia" : "Faltam " + n + " dias"; c.hidden = false; }
+    if (n >= 0) { c.textContent = n === 0 ? T("É hoje", "It's today") : n === 1 ? T("Falta 1 dia", "1 day to go") : T("Faltam " + n + " dias", n + " days to go"); c.hidden = false; }
     if (!vendaAberta) fecharVenda();
   }
   function fecharVenda() {
     vendaAberta = false;
-    document.querySelectorAll("[data-preco]").forEach(function (el) { el.innerHTML = "<span>A venda online terminou. Informações: 84 626 2054.</span>"; });
+    document.querySelectorAll("[data-preco]").forEach(function (el) { el.innerHTML = "<span>" + T("A venda online terminou. Informações: 84 626 2054.", "Online sales have closed. Information: 84 626 2054.") + "</span>"; });
     document.querySelectorAll("[data-comprar]").forEach(function (a) { a.remove(); });
-    var nota = document.getElementById("rev-nota"); if (nota) nota.innerHTML = 'Informações: <a href="tel:+258846262054">84 626 2054</a>.';
+    var nota = document.getElementById("rev-nota"); if (nota) nota.innerHTML = T("Informações", "Information") + ': <a href="tel:+258846262054">84 626 2054</a>.';
     var av = document.getElementById("aviso-rev"); if (av) av.remove();
   }
   // dados estruturados dos eventos, para o Google mostrar data, local e preço nas pesquisas
   function eventosGoogle(eventos) {
     var lista = (eventos || []).filter(function (e) { return e && e.slug && e.inicio_em; }).map(function (e) {
       var url = "https://bilhetes.requinte.co.mz/comprar/?e=" + encodeURIComponent(e.slug);
-      var img = e.imagem_url || (ARTE[e.slug] ? "https://requinte.co.mz/" + ARTE[e.slug] : "https://requinte.co.mz/img/partilha.jpg");
+      var img = e.imagem_url || (ARTE[e.slug] ? "https://requinte.co.mz" + ARTE[e.slug] : "https://requinte.co.mz/img/partilha.jpg");
       var ofertas = (e.precos || []).filter(function (p) { return p.preco > 0 && p.venda_aberta !== false; }).map(function (p) {
         var mesa = p.multiplos && p.multiplos.length ? Math.min.apply(null, p.multiplos) : 0;
-        var o = { "@type": "Offer", name: mesa ? p.nome + ", mesa de " + mesa + " pessoas" : p.nome, price: mesa ? p.preco * mesa : p.preco, priceCurrency: "MZN", url: url, availability: "https://schema.org/" + ((p.disponivel == null || p.disponivel > 0) ? "InStock" : "SoldOut") };
+        var o = { "@type": "Offer", name: mesa ? nm(p.nome) + T(", mesa de ", ", table for ") + mesa + T(" pessoas", " people") : nm(p.nome), price: mesa ? p.preco * mesa : p.preco, priceCurrency: "MZN", url: url, availability: "https://schema.org/" + ((p.disponivel == null || p.disponivel > 0) ? "InStock" : "SoldOut") };
         var ate = p.lote_termina_em || e.venda_online_ate; if (ate) o.validThrough = ate;        return o;
       });
-      var ev = { "@context": "https://schema.org", "@type": "Event", name: e.nome, startDate: e.inicio_em, eventStatus: "https://schema.org/EventScheduled",
+      var ev = { "@context": "https://schema.org", "@type": "Event", name: nm(e.nome), startDate: e.inicio_em, eventStatus: "https://schema.org/EventScheduled",
         eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-        location: { "@type": "Place", name: e.local || "Clube Náutico da Beira", address: { "@type": "PostalAddress", streetAddress: "Clube Náutico da Beira", addressLocality: "Beira", addressCountry: "MZ" } },
-        image: [img], description: e.resumo || "", url: url,
+        location: { "@type": "Place", name: nm(e.local) || "Clube Náutico da Beira", address: { "@type": "PostalAddress", streetAddress: "Clube Náutico da Beira", addressLocality: "Beira", addressCountry: "MZ" } },
+        image: [img], description: (EN && EN_RESUMO[e.slug]) || e.resumo || "", url: url,
         organizer: { "@type": "Organization", name: "Requinte Wine Restaurante", url: "https://requinte.co.mz/" } };
       if (e.portas_em && e.portas_em !== e.inicio_em) ev.doorTime = e.portas_em;
       if (ofertas.length) ev.offers = ofertas;
@@ -601,41 +657,42 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       var ev = porSlug[el.dataset.preco], h = ev ? precoHtml(ev) : ""; if (h) el.innerHTML = h + el.innerHTML;
     });
     var bf = SLUGS.map(function (s) { return porSlug[s]; }).filter(Boolean).map(function (e) { return (e.precos || []).filter(function (p) { return /^black friday/i.test(p.lote || "") && p.lote_termina_em && p.venda_aberta !== false; })[0]; }).filter(Boolean)[0];
-    var av = document.getElementById("aviso-txt"); if (av && bf) av.textContent = "Réveillon no Clube Náutico, 31 de Dezembro. Preços Black Friday até " + dia(bf.lote_termina_em) + ".";
+    var av = document.getElementById("aviso-txt"); if (av && bf) av.textContent = T("Réveillon no Clube Náutico, 31 de Dezembro. Preços Black Friday até ", "New Year's Eve at Clube Náutico, 31 December. Black Friday prices until ") + dia(bf.lote_termina_em) + ".";
   }
 
   // ---------- panfletos dos eventos actuais ----------
   function quando(p) {
-    if (!p.bilhetes) return p.quando_texto || "";
-    var x = partes(p.inicio); return DIAS[x.ds] + ", " + x.d + " de " + MESES[x.m - 1] + ", " + (p.portas && p.portas !== p.inicio ? "portas às " + hora(p.portas) : "às " + hora(p.inicio));
+    if (!p.bilhetes) return (EN && p.quando_texto_en) || p.quando_texto || "";
+    var x = partes(p.inicio); return DIAS[x.ds] + ", " + x.d + T(" de ", " ") + MESES[x.m - 1] + ", " + (p.portas && p.portas !== p.inicio ? T("portas às ", "doors at ") + hora(p.portas) : T("às ", "at ") + hora(p.inicio));
   }
   function panfleto(p) {
+    if (EN) p = Object.assign({}, p, { titulo: p.titulo_en || nm(p.titulo), local: nm(p.local), link_texto: p.link_texto_en || nm(p.link_texto || "Saber mais") });
     var q = quando(p), img;
-    if (p.imagem) img = '<img loading="lazy" alt="Cartaz: ' + esc(p.titulo) + '" src="' + esc(p.imagem) + '">';
-    else { var x = p.bilhetes ? partes(p.inicio) : null; img = '<span class="cartaz-arte">' + (ARTE[p.slug] ? '<img alt="" src="' + ARTE[p.slug] + '"><b>' + (x ? DIAS[x.ds] + ", " + x.d + " de " + MESES[x.m - 1] : esc(p.titulo)) + "</b>" : "<b>" + esc(p.titulo) + "</b>") + (x ? "<span>" + (p.portas && p.portas !== p.inicio ? "Portas às " + hora(p.portas) : "Às " + hora(p.inicio)) + "</span>" : "<span>" + esc(q) + "</span>") + (p.local ? "<i>" + esc(p.local) + "</i>" : "") + "</span>"; }
-    var corpo = '<span class="cartaz">' + img + "</span><b>" + esc(p.titulo) + '</b><span class="quando">' + esc(q) + "</span>" + (p.link ? '<span class="acao">' + esc(p.link_texto || "Saber mais") + "</span>" : "");
+    if (p.imagem) img = '<img loading="lazy" alt="' + T("Cartaz: ", "Poster: ") + esc(p.titulo) + '" src="' + esc(p.imagem) + '">';
+    else { var x = p.bilhetes ? partes(p.inicio) : null; img = '<span class="cartaz-arte">' + (ARTE[p.slug] ? '<img alt="" src="' + ARTE[p.slug] + '"><b>' + (x ? DIAS[x.ds] + ", " + x.d + T(" de ", " ") + MESES[x.m - 1] : esc(p.titulo)) + "</b>" : "<b>" + esc(p.titulo) + "</b>") + (x ? "<span>" + (p.portas && p.portas !== p.inicio ? T("Portas às ", "Doors at ") + hora(p.portas) : T("Às ", "At ") + hora(p.inicio)) + "</span>" : "<span>" + esc(q) + "</span>") + (p.local ? "<i>" + esc(p.local) + "</i>" : "") + "</span>"; }
+    var corpo = '<span class="cartaz">' + img + "</span><b>" + esc(p.titulo) + '</b><span class="quando">' + esc(q) + "</span>" + (p.link ? '<span class="acao">' + esc(p.link_texto || T("Saber mais", "Find out more")) + "</span>" : "");
     return p.link ? '<a class="panfleto" href="' + esc(p.link) + '"' + (p.bilhetes ? "" : ' target="_blank" rel="noopener"') + ">" + corpo + "</a>" : '<div class="panfleto">' + corpo + "</div>";
   }
   function panfletos(lista) {
     var el = document.getElementById("panfletos");
-    if (!Array.isArray(lista) || !lista.length) { el.innerHTML = '<p>De momento não há eventos anunciados. Siga-nos no <a href="https://www.instagram.com/requintegroup/" target="_blank" rel="noopener">Instagram</a> para saber dos próximos.</p>'; return; }
+    if (!Array.isArray(lista) || !lista.length) { el.innerHTML = T('<p>De momento não há eventos anunciados. Siga-nos no <a href="https://www.instagram.com/requintegroup/" target="_blank" rel="noopener">Instagram</a> para saber dos próximos.</p>', '<p>There are no events announced at the moment. Follow us on <a href="https://www.instagram.com/requintegroup/" target="_blank" rel="noopener">Instagram</a> to hear about the next ones.</p>'); return; }
     el.innerHTML = lista.map(panfleto).join("");
     el.querySelectorAll(".cartaz > img").forEach(function (img) { img.addEventListener("error", function () { img.closest(".panfleto").remove(); }, { once: true }); });
   }
 
   // ---------- galeria: fotografias postas pela equipa na página das fotografias do menu ----------
   var albuns = [], aberto = null, pos = 0, VISIVEIS = 6;
-  var ESPACOS = { descricao: "Os nossos espaços", data: "", fotos: [
-    { url: "img/espaco-esplanada-mar.jpg", legenda: "A esplanada, sobre a praia do Clube Náutico" },
-    { url: "img/espaco-esplanada-entrada.jpg", legenda: "Esplanada, à entrada do restaurante" },
-    { url: "img/espaco-esplanada-praia.jpg", legenda: "Esplanada, com o mar ao fundo" },
-    { url: "img/espaco-esplanada-mesas.jpg", legenda: "Esplanada, mesas altas e baixas" },
-    { url: "img/espaco-sala-bar.jpg", legenda: "Sala interior, com o bar ao fundo" },
-    { url: "img/espaco-sala-mesas.jpg", legenda: "Sala interior" },
-    { url: "img/espaco-sala-vip.jpg", legenda: "Sala VIP" }
+  var ESPACOS = { descricao: T("Os nossos espaços", "Our spaces"), data: "", fotos: [
+    { url: "/img/espaco-esplanada-mar.jpg", legenda: T("A esplanada, sobre a praia do Clube Náutico", "The terrace, above the Clube Náutico beach") },
+    { url: "/img/espaco-esplanada-entrada.jpg", legenda: T("Esplanada, à entrada do restaurante", "Terrace, at the restaurant entrance") },
+    { url: "/img/espaco-esplanada-praia.jpg", legenda: T("Esplanada, com o mar ao fundo", "Terrace, with the sea behind") },
+    { url: "/img/espaco-esplanada-mesas.jpg", legenda: T("Esplanada, mesas altas e baixas", "Terrace, high and low tables") },
+    { url: "/img/espaco-sala-bar.jpg", legenda: T("Sala interior, com o bar ao fundo", "Indoor dining room, with the bar at the back") },
+    { url: "/img/espaco-sala-mesas.jpg", legenda: T("Sala interior", "Indoor dining room") },
+    { url: "/img/espaco-sala-vip.jpg", legenda: T("Sala VIP", "VIP room") }
   ] };
-  function diaAlbum(d) { var p = String(d || "").slice(0, 10).split("-"); if (p.length < 3) return ""; var t = Number(p[2]) + " de " + MESES[Number(p[1]) - 1]; return p[0] === String(new Date(AGORA).getFullYear()) ? t : t + " de " + p[0]; }
-  function nFotos(n) { return n + (n === 1 ? " fotografia" : " fotografias"); }
+  function diaAlbum(d) { var p = String(d || "").slice(0, 10).split("-"); if (p.length < 3) return ""; var t = Number(p[2]) + T(" de ", " ") + MESES[Number(p[1]) - 1]; return p[0] === String(new Date(AGORA).getFullYear()) ? t : t + T(" de ", " ") + p[0]; }
+  function nFotos(n) { return n + (n === 1 ? T(" fotografia", " photo") : T(" fotografias", " photos")); }
   function pintaAlbuns(todos) {
     var el = document.getElementById("albuns"), lista = todos ? albuns : albuns.slice(0, VISIVEIS);
     el.innerHTML = lista.map(function (a, i) { return '<button type="button" class="album" data-a="' + i + '"><img loading="lazy" alt="" src="' + esc(a.fotos[0].mini) + '"><b>' + esc(a.descricao) + "</b><span>" + diaAlbum(a.data) + ", " + nFotos(a.fotos.length) + "</span></button>"; }).join("");
@@ -645,7 +702,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var a = aberto, f = a.fotos[pos], img = document.getElementById("v-img");
     img.src = f.url; img.alt = f.legenda || a.descricao;
     document.getElementById("v-tit").textContent = f.legenda || a.descricao;
-    document.getElementById("v-cont").textContent = [diaAlbum(a.data), a.fotos.length > 1 ? (pos + 1) + " de " + a.fotos.length : ""].filter(Boolean).join(", ");
+    document.getElementById("v-cont").textContent = [diaAlbum(a.data), a.fotos.length > 1 ? (pos + 1) + T(" de ", " of ") + a.fotos.length : ""].filter(Boolean).join(", ");
     document.getElementById("v-ant").hidden = document.getElementById("v-seg").hidden = a.fotos.length < 2;
     if (a.fotos.length > 1) { var prox = new Image(); prox.src = a.fotos[(pos + 1) % a.fotos.length].url; }
   }
@@ -672,6 +729,18 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     document.getElementById("fotografias").hidden = false; document.getElementById("nav-fotos").hidden = false;
   }
 
+  (function () {
+    var el = document.getElementById("sug-lingua"); if (!el) return;
+    var ls = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]).map(function (x) { return String(x).toLowerCase(); });
+    var fala = function (c) { return ls.some(function (x) { return x.indexOf(c) === 0; }); };
+    var txt = "";
+    if (!EN && !fala("pt")) txt = fala("zh") ? '<a href="zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a> <a href="en/" lang="en" hreflang="en">View this site in English</a>' : '<a href="en/" lang="en" hreflang="en">View this site in English</a>';
+    else if (EN && fala("zh")) txt = '<a href="../zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a>';
+    else if (EN && fala("pt")) txt = '<a href="../" lang="pt" hreflang="pt">Ver o site em português</a>';
+    try { if (!txt || localStorage.getItem("rq_sug_lingua") === "x") return; } catch (e) { if (!txt) return; }
+    document.getElementById("sug-txt").innerHTML = txt; el.hidden = false;
+    document.getElementById("sug-x").addEventListener("click", function () { el.hidden = true; try { localStorage.setItem("rq_sug_lingua", "x"); } catch (e) {} });
+  })();
   revFase();
   pedir("fn_eventos_publicos").then(revDados, function () {});
   pedir("fn_panfletos_site").then(panfletos, function () { panfletos([]); });
@@ -707,6 +776,8 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(h)) alvo = "mapa";
       else if (/wa\.me|whatsapp\.com/.test(h)) alvo = "whatsapp";
       else if (/clubenautico\.co\.mz/.test(h)) alvo = "clube";
+      else if (/tripadvisor\./.test(h)) alvo = "tripadvisor";
+      else if (/g\.page\/r\/|writereview/.test(h)) alvo = "google-avaliar";
       else if (/(^|\/)menu\/?$/.test(h)) alvo = "menu";
       if (alvo) envia("c", alvo);
     }, true);

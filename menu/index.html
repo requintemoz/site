@@ -6,6 +6,10 @@
 <title>Menu | Requinte Wine Restaurante, Beira</title>
 <meta name="description" content="Menu do Requinte Wine Restaurante, no Clube Náutico da Beira: marisco, grelhados, pizzas, bebidas e mais de 60 vinhos, com os preços em vigor.">
 <link rel="canonical" href="https://requinte.co.mz/menu/">
+<link rel="alternate" hreflang="pt" href="https://requinte.co.mz/menu/">
+<link rel="alternate" hreflang="en" href="https://requinte.co.mz/en/menu/">
+<link rel="alternate" hreflang="zh-Hans" href="https://requinte.co.mz/zh/menu/">
+<link rel="alternate" hreflang="x-default" href="https://requinte.co.mz/menu/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Requinte Wine Restaurante">
 <meta property="og:locale" content="pt_MZ">
@@ -34,6 +38,7 @@
     "url": "https://requinte.co.mz/",
     "telephone": "+258857511629",
     "hasMenu": "https://requinte.co.mz/menu/",
+    "sameAs": ["https://www.instagram.com/requintegroup/", "https://www.facebook.com/profile.php?id=61577727187553", "https://www.tripadvisor.com/Restaurant_Review-g298353-d2418050-Reviews-Clube_Nautico-Beira_Sofala_Province.html", "https://www.google.com/maps/place/?q=place_id:ChIJ9y6JsQ9AKh8R-BHwmpiaZTs"],
     "address": { "@type": "PostalAddress", "streetAddress": "Clube Náutico da Beira", "addressLocality": "Beira", "addressRegion": "Sofala", "addressCountry": "MZ" }
   },
   "breadcrumb": {
@@ -73,11 +78,22 @@ button{font:inherit;color:inherit}
 h1,h2{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0;color:var(--castanho)}
 
 .topo{border-bottom:1px solid var(--linha)}
-.topo .larg{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:12px;padding-bottom:12px}
+.topo .larg{display:flex;align-items:center;justify-content:flex-start;gap:20px 28px;padding-top:12px;padding-bottom:12px}
 .topo img{height:58px;width:auto}
 .nav{display:flex;gap:28px;font-weight:600;font-stretch:90%}
 .nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover,.nav a[aria-current]{border-color:var(--castanho)}
+.topo .larg > a:first-child{order:0}
+.nav{order:1;margin-left:auto}
+.linguas{order:2;display:flex;gap:6px;flex:none}
+.linguas a{font-size:.82rem;font-weight:700;letter-spacing:.02em;padding:5px 10px;border:1px solid var(--linha);border-radius:999px;text-decoration:none;color:var(--cinza);line-height:1.2}
+.linguas a:hover{border-color:var(--castanho);color:var(--castanho)}
+.linguas a[aria-current]{background:var(--castanho);border-color:var(--castanho);color:#fff}
+.sug-lingua{background:var(--papel);border-bottom:1px solid var(--linha);font-size:.93rem}
+.sug-lingua .larg{display:flex;gap:6px 16px;align-items:center;justify-content:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.sug-lingua a{font-weight:700;color:var(--castanho)}
+.sug-lingua button{border:0;background:none;cursor:pointer;color:var(--cinza);font-size:1.2rem;line-height:1;padding:2px 6px}
+.pt-nome{display:block;color:var(--cinza);font-size:.85rem;font-weight:400;margin-top:1px}
 
 .cabeca{padding-top:48px;padding-bottom:28px}
 .cabeca h1{font-size:clamp(2.6rem,6vw,4.2rem);margin-bottom:18px}
@@ -139,10 +155,16 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
 .rodape{border-top:1px solid var(--linha);font-size:.92rem;color:var(--cinza)}
 .rodape .larg{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:28px}
 .rodape a{text-underline-offset:3px}
+.redes{display:flex;flex-wrap:wrap;gap:10px 20px}
+.redes a{display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+.redes a:hover{color:var(--castanho)}
+.redes svg{width:18px;height:18px}
+.aviso .opiniao a{font-weight:700;color:var(--castanho)}
 
 @media (max-width:900px){
   .topo .larg{flex-wrap:wrap;gap:6px 20px}
-  .nav{order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:.95rem}
+  .nav{order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:.95rem;margin-left:0}
+  .linguas{margin-left:auto}
   .nav::-webkit-scrollbar{display:none}
 }
 @media (max-width:560px){
@@ -173,8 +195,10 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
       <a href="../#adega">Adega e charcutaria</a>
       <a href="../#contactos">Contactos</a>
     </nav>
+    <div class="linguas" role="navigation" aria-label="Língua"><a href="./" lang="pt" hreflang="pt" aria-current="true">PT</a><a href="../en/menu/" lang="en" hreflang="en">EN</a><a href="../zh/menu/" lang="zh-Hans" hreflang="zh-Hans">中文</a></div>
   </div>
 </header>
+<div class="sug-lingua" id="sug-lingua" hidden><div class="larg"><span id="sug-txt"></span><button type="button" id="sug-x" aria-label="Fechar">&times;</button></div></div>
 
 <main>
   <section class="estreito cabeca">
@@ -204,6 +228,7 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
     <div class="estreito">
       <p>Se alguma coisa não estiver ao seu gosto, fale com a supervisora de turno.</p>
       <p>Reservas e entregas: <a href="tel:+258857511629">85 751 1629</a>.</p>
+      <p class="opiniao">Gostou? Deixe a sua opinião no <a href="https://g.page/r/CfgR8JqYmmU7EBM/review" target="_blank" rel="noopener">Google</a> ou no <a href="https://www.tripadvisor.com/Restaurant_Review-g298353-d2418050-Reviews-Clube_Nautico-Beira_Sofala_Province.html" target="_blank" rel="noopener">Tripadvisor</a>, e siga-nos no <a href="https://www.instagram.com/requintegroup/" target="_blank" rel="noopener">Instagram</a> e no <a href="https://www.facebook.com/profile.php?id=61577727187553" target="_blank" rel="noopener">Facebook</a>.</p>
     </div>
   </section>
 </main>
@@ -214,6 +239,12 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
   <div class="larg">
     <span>Requinte Wine Restaurante, Lda</span>
     <a href="../">requinte.co.mz</a>
+    <span class="redes">
+      <a href="https://www.instagram.com/requintegroup/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61577727187553" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg>Facebook</a>
+      <a href="https://www.tripadvisor.com/Restaurant_Review-g298353-d2418050-Reviews-Clube_Nautico-Beira_Sofala_Province.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="13" r="4"/><circle cx="17" cy="13" r="4"/><circle cx="7" cy="13" r="1.2" fill="currentColor" stroke="none"/><circle cx="17" cy="13" r="1.2" fill="currentColor" stroke="none"/><path d="M3 8.5c2.6-2.4 5.6-3.5 9-3.5s6.4 1.1 9 3.5M12 16.5l-1.6 1.8M12 16.5l1.6 1.8"/></svg>Tripadvisor</a>
+      <a href="https://www.google.com/maps/place/?q=place_id:ChIJ9y6JsQ9AKh8R-BHwmpiaZTs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Google</a>
+    </span>
   </div>
 </footer>
 
@@ -223,13 +254,23 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
   var API = "https://kbyjspzkcvsurzpypfum.supabase.co/rest/v1/rpc/menu_api";
   var CHAVE = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtieWpzcHprY3ZzdXJ6cHlwZnVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM1MjI5ODksImV4cCI6MjEwOTA5ODk4OX0.cd5yrY8yBX7uJmLRzAhzXqf51JZmElqt3YCBs43Fq70"; // chave pública, a mesma do menu das mesas
   var CACHE = "requinte-menu-site";
-  var GRUPOS = { comida: "Comida", bebidas: "Bebidas", vinhos: "Vinhos" };
+  var L = (document.documentElement.lang || "pt").slice(0, 2); // pt, en ou zh: a mesma página serve /menu/, /en/menu/ e /zh/menu/
+  var TX = {
+    pt: { comida: "Comida", bebidas: "Bebidas", vinhos: "Vinhos", casa: "Sugestão da casa", produtor: "Produtor", regiao: "Região", castas: "Castas", estilo: "Estilo", alcool: "Álcool", notas: "Notas de prova", acompanha: "Acompanha", em5: " em 5", aval: " avaliações", fonte: "Fonte: Vivino", nada: "Nada encontrado para", vazio: "Esta parte do menu está vazia de momento.", resultados: " resultados.", erro: "Não foi possível carregar o menu. Verifique a ligação à internet e tente de novo.", denovo: "Tentar de novo", carregar: "A carregar o menu...", fechar: "Fechar" },
+    en: { comida: "Food", bebidas: "Drinks", vinhos: "Wines", casa: "House favourite", produtor: "Winery", regiao: "Region", castas: "Grapes", estilo: "Style", alcool: "Alcohol", notas: "Tasting notes", acompanha: "Pairs with", em5: " out of 5", aval: " ratings", fonte: "Source: Vivino", nada: "Nothing found for", vazio: "This part of the menu is empty at the moment.", resultados: " results.", erro: "The menu could not be loaded. Check your internet connection and try again.", denovo: "Try again", carregar: "Loading the menu...", fechar: "Close" },
+    zh: { comida: "餐食", bebidas: "饮品", vinhos: "葡萄酒", casa: "本店推荐", produtor: "酒庄", regiao: "产区", castas: "葡萄品种", estilo: "风格", alcool: "酒精度", notas: "风味", acompanha: "搭配", em5: " / 5", aval: " 条评分", fonte: "来源：Vivino", nada: "未找到", vazio: "菜单的这一部分暂时没有内容。", resultados: " 个结果。", erro: "菜单无法加载，请检查网络连接后重试。", denovo: "重试", carregar: "菜单加载中……", fechar: "关闭" }
+  }[L] || null;
+  if (!TX) L = "pt";
+  function t(k) { return (TX || {})[k] || k; }
+  // conteúdo na língua da página: campos _en e _zh do servidor; o chinês que faltar aparece em inglês
+  function campo(o, k) { return (L !== "pt" && o[k + "_" + L]) || (L === "zh" && o[k + "_en"]) || o[k] || ""; }
+  var GRUPOS = { comida: t("comida"), bebidas: t("bebidas"), vinhos: t("vinhos") };
   var M = null, grupo = "comida", lista = [];
 
   // os textos vêm do Loyverse: troca travessões, aspas angulares, reticências e pontos médios por sinais simples (igual ao menu das mesas)
   function limpa(s) { return String(s == null ? "" : s).replace(/(\d)\s*[\u2013\u2014]\s*(\d)/g, "$1-$2").replace(/\s+[\u2013\u2014]\s+([^\u2013\u2014]+)$/, " ($1)").replace(/[\u2013\u2014]/g, "-").replace(/[\u00ab\u00bb\u201c\u201d]/g, '"').replace(/\u2026/g, "...").replace(/\s\u00b7\s/g, ", "); }
   function esc(s) { return limpa(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function mt(v) { return String(Math.round(Number(v) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " MT"; }
+  function mt(v) { return String(Math.round(Number(v) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, L === "pt" ? "." : ",") + " MT"; }
   function norm(s) { return limpa(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
   function foto(u, w) {
     u = String(u || ""); var m = u.match(/[-\w]{25,}/);
@@ -245,21 +286,21 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
       if (g === "comida" && /sumo|bebida|refresco|mocktail/i.test(s.nome)) g = "bebidas";
       if (g !== "vinhos" && /vinho|espumante|champanhe/i.test(s.nome)) g = "vinhos";
       var itens = (s.itens || []).filter(function (it) { return it && it.nome; });
-      if (itens.length) lista.push({ id: "s" + i, nome: s.nome, grupo: g, itens: itens });
+      if (itens.length) lista.push({ id: "s" + i, nome: campo(s, "nome"), grupo: g, itens: itens });
     });
   }
 
   function linhaVinho(v) {
     if (!v) return "";
-    return [v.regiao, v.castas].filter(Boolean).join(", ");
+    return [campo(v, "regiao"), v.castas].filter(Boolean).join(", ");
   }
   function itemHtml(it, si, ii) {
     var v = it.vivino && typeof it.vivino === "object" ? it.vivino : null;
     var sub = linhaVinho(v), tem = !!(it.foto || v || it.descricao);
-    var txt = '<span class="linha"><span class="nome">' + esc(it.nome) + '</span><span class="pontos"></span><span class="preco">' + mt(it.preco) + '</span></span>' +
+    var txt = '<span class="linha"><span class="nome">' + esc(campo(it, "nome")) + (L === "zh" ? '<span class="pt-nome" lang="pt">' + esc(it.nome) + "</span>" : "") + '</span><span class="pontos"></span><span class="preco">' + mt(it.preco) + '</span></span>' +
       (sub ? '<span class="sub">' + esc(sub) + '</span>' : "") +
-      (it.descricao ? '<span class="desc">' + esc(it.descricao) + '</span>' : "") +
-      ((it.etiquetas || []).indexOf("chef") >= 0 ? '<span class="casa">Sugestão da casa</span>' : "");
+      (it.descricao ? '<span class="desc">' + esc(campo(it, "descricao")) + '</span>' : "") +
+      ((it.etiquetas || []).indexOf("chef") >= 0 ? '<span class="casa">' + t("casa") + '</span>' : "");
     var img = it.foto ? '<img class="foto" loading="lazy" alt="" src="' + esc(foto(it.foto, 400)) + '" width="84" height="84">' : "";
     var inner = "<span>" + txt + "</span>" + img;
     return "<li>" + (tem && (it.foto || v) ? '<button type="button" class="it" data-it="' + si + "-" + ii + '">' + inner + "</button>" : '<div class="it">' + inner + "</div>") + "</li>";
@@ -272,12 +313,12 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
     var secs = [];
     lista.forEach(function (s, si) {
       if (!q && s.grupo !== grupo) return;
-      var its = s.itens.map(function (it, ii) { return { it: it, ii: ii }; }).filter(function (x) { return !q || norm(x.it.nome + " " + (x.it.descricao || "") + " " + linhaVinho(x.it.vivino)).indexOf(q) >= 0; });
+      var its = s.itens.map(function (it, ii) { return { it: it, ii: ii }; }).filter(function (x) { return !q || norm(x.it.nome + " " + campo(x.it, "nome") + " " + (x.it.descricao || "") + " " + campo(x.it, "descricao") + " " + linhaVinho(x.it.vivino)).indexOf(q) >= 0; });
       if (its.length) secs.push({ s: s, si: si, its: its });
     });
     document.getElementById("seccoes").innerHTML = secs.map(function (x) { return '<a href="#' + x.s.id + '">' + esc(x.s.nome) + "</a>"; }).join("");
-    if (!secs.length) { el.innerHTML = '<p class="vazio">' + (q ? "Nada encontrado para \"" + esc(document.getElementById("procura").value.trim()) + "\"." : "Esta parte do menu está vazia de momento.") + "</p>"; return; }
-    el.innerHTML = (q ? '<p class="vazio" style="padding-bottom:0">' + secs.reduce(function (n, x) { return n + x.its.length; }, 0) + " resultados.</p>" : "") +
+    if (!secs.length) { el.innerHTML = '<p class="vazio">' + (q ? t("nada") + " \"" + esc(document.getElementById("procura").value.trim()) + "\"." : t("vazio")) + "</p>"; return; }
+    el.innerHTML = (q ? '<p class="vazio" style="padding-bottom:0">' + secs.reduce(function (n, x) { return n + x.its.length; }, 0) + t("resultados") + "</p>" : "") +
       secs.map(function (x) {
         return '<section class="sec" id="' + x.s.id + '"><h2>' + esc(x.s.nome) + "</h2>" + (q ? '<p class="grupo-de">' + GRUPOS[x.s.grupo] + "</p>" : "") +
           '<ul class="itens">' + x.its.map(function (y) { return itemHtml(y.it, x.si, y.ii); }).join("") + "</ul></section>";
@@ -290,22 +331,23 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
     var v = it.vivino && typeof it.vivino === "object" ? it.vivino : null, d = document.getElementById("ficha");
     var linhas = [];
     if (v) {
-      if (v.produtor) linhas.push(["Produtor", v.produtor]);
-      if (v.regiao) linhas.push(["Região", v.regiao]);
-      if (v.castas) linhas.push(["Castas", v.castas]);
-      if (v.estilo) linhas.push(["Estilo", v.estilo]);
-      if (v.alcool) linhas.push(["Álcool", v.alcool]);
-      if (v.notas && v.notas.length) linhas.push(["Notas de prova", v.notas.join("; ")]);
-      if (v.harmoniza && v.harmoniza.length) linhas.push(["Acompanha", v.harmoniza.join(", ")]);
-      if (v.nota) linhas.push(["Vivino", String(v.nota).replace(".", ",") + " em 5" + (v.n ? " (" + String(v.n).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " avaliações)" : "")]);
+      var notas = campo(v, "notas"), harm = campo(v, "harmoniza"), sep = L === "zh" ? "、" : ", ";
+      if (v.produtor) linhas.push([t("produtor"), v.produtor]);
+      if (v.regiao) linhas.push([t("regiao"), campo(v, "regiao")]);
+      if (v.castas) linhas.push([t("castas"), v.castas]);
+      if (v.estilo) linhas.push([t("estilo"), campo(v, "estilo")]);
+      if (v.alcool) linhas.push([t("alcool"), v.alcool]);
+      if (notas && notas.length) linhas.push([t("notas"), [].concat(notas).join(L === "zh" ? "；" : "; ")]);
+      if (harm && harm.length) linhas.push([t("acompanha"), [].concat(harm).join(sep)]);
+      if (v.nota) linhas.push(["Vivino", (L === "pt" ? String(v.nota).replace(".", ",") : String(v.nota)) + t("em5") + (v.n ? " (" + String(v.n).replace(/\B(?=(\d{3})+(?!\d))/g, L === "pt" ? "." : ",") + t("aval") + ")" : "")]);
     }
     var dataV = v && v.data ? String(v.data).slice(0, 10).split("-").reverse().join("/") : "";
-    d.innerHTML = '<button type="button" class="fechar" aria-label="Fechar">×</button>' +
+    d.innerHTML = '<button type="button" class="fechar" aria-label="' + t("fechar") + '">×</button>' +
       (it.foto ? '<img alt="" src="' + esc(foto(it.foto, 1000)) + '">' : "") +
-      '<div class="corpo"><h3>' + esc(it.nome) + '</h3><span class="preco">' + mt(it.preco) + "</span>" +
-      (it.descricao ? "<p>" + esc(it.descricao) + "</p>" : "") +
+      '<div class="corpo"><h3>' + esc(campo(it, "nome")) + '</h3>' + (L === "zh" ? '<p class="pt-nome" lang="pt">' + esc(it.nome) + "</p>" : "") + '<span class="preco">' + mt(it.preco) + "</span>" +
+      (it.descricao ? "<p>" + esc(campo(it, "descricao")) + "</p>" : "") +
       (linhas.length ? "<dl>" + linhas.map(function (l) { return "<dt>" + esc(l[0]) + "</dt><dd>" + esc(l[1]) + "</dd>"; }).join("") + "</dl>" : "") +
-      (v ? '<p class="fonte">Fonte: Vivino' + (dataV ? ", " + dataV : "") + ".</p>" : "") + "</div>";
+      (v ? '<p class="fonte">' + t("fonte") + (dataV ? (L === "zh" ? "，" : ", ") + dataV : "") + (L === "zh" ? "" : ".") + "</p>" : "") + "</div>";
     d.querySelector(".fechar").addEventListener("click", function () { d.close(); });
     if (d.showModal) d.showModal(); else d.setAttribute("open", "");
     d.scrollTop = 0;
@@ -326,10 +368,23 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
   document.getElementById("procura").addEventListener("input", function () { clearTimeout(tProcura); tProcura = setTimeout(function () { if (M) render(); }, 180); });
 
   var h = location.hash.replace("#", ""); if (GRUPOS[h]) grupo = h;
+  // quem tem o telemóvel noutra língua vê uma linha discreta com a versão na sua língua (sem redireccionar)
+  (function () {
+    var el = document.getElementById("sug-lingua"); if (!el) return;
+    var ls = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]).map(function (x) { return String(x).toLowerCase(); });
+    var fala = function (c) { return ls.some(function (x) { return x.indexOf(c) === 0; }); };
+    var raiz = L === "pt" ? "../" : "../../", txt = "";
+    if (L !== "zh" && fala("zh")) txt = '<a href="' + raiz + 'zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a>';
+    else if (L === "pt" && !fala("pt")) txt = '<a href="../en/menu/" lang="en" hreflang="en">See the menu in English</a>';
+    else if (L !== "pt" && fala("pt")) txt = '<a href="../../menu/" lang="pt" hreflang="pt">Ver o menu em português</a>';
+    try { if (!txt || localStorage.getItem("rq_sug_lingua") === "x") return; } catch (e) { if (!txt) return; }
+    document.getElementById("sug-txt").innerHTML = txt; el.hidden = false;
+    document.getElementById("sug-x").addEventListener("click", function () { el.hidden = true; try { localStorage.setItem("rq_sug_lingua", "x"); } catch (e) {} });
+  })();
 
   function erro() {
-    document.getElementById("conteudo").innerHTML = '<div class="estado"><p>Não foi possível carregar o menu. Verifique a ligação à internet e tente de novo.</p><button class="btn" type="button" id="denovo">Tentar de novo</button></div>';
-    document.getElementById("denovo").addEventListener("click", function () { document.getElementById("conteudo").innerHTML = '<p class="estado">A carregar o menu...</p>'; carregar(); });
+    document.getElementById("conteudo").innerHTML = '<div class="estado"><p>' + t("erro") + '</p><button class="btn" type="button" id="denovo">' + t("denovo") + '</button></div>';
+    document.getElementById("denovo").addEventListener("click", function () { document.getElementById("conteudo").innerHTML = '<p class="estado">' + t("carregar") + '</p>'; carregar(); });
   }
   function carregar() {
     fetch(API, { method: "POST", headers: { apikey: CHAVE, Authorization: "Bearer " + CHAVE, "Content-Type": "application/json" }, body: JSON.stringify({ p_fn: "menuPublico", p_args: [] }) })
@@ -376,6 +431,8 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
       else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(h)) alvo = "mapa";
       else if (/wa\.me|whatsapp\.com/.test(h)) alvo = "whatsapp";
       else if (/clubenautico\.co\.mz/.test(h)) alvo = "clube";
+      else if (/tripadvisor\./.test(h)) alvo = "tripadvisor";
+      else if (/g\.page\/r\/|writereview/.test(h)) alvo = "google-avaliar";
       else if (/(^|\/)menu\/?$/.test(h)) alvo = "menu";
       if (alvo) envia("c", alvo);
     }, true);
