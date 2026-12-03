@@ -676,6 +676,12 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var av = document.getElementById("aviso-rev"); if (av) av.remove();
   }
   // dados estruturados dos eventos, para o Google mostrar data, local e preço nas pesquisas
+  // 3/12/2026: hora de fim, artistas e início da fase de preços em vigor (avisos do Google Search Console)
+  var FIM_EV = { "reveillon-clube-nautico": "2027-01-01T04:00:00+02:00", "clube-n-utico---praia-rampa-pesca": "2027-01-01T06:00:00+02:00" };
+  var ARTISTAS_EV = { "reveillon-clube-nautico": ["Celio Figeredo", "Shakil", "Kooler", "Riise", "Lino Baiano"],
+    "clube-n-utico---praia-rampa-pesca": ["Visca", "Allen", "Riise", "Kooler", "Wallas Bob", "Kmercy", "Waldo", "Lino Baiano", "Stizzy MC"] };
+  var FASES_PRECO = ["2026-11-26T00:00:00+02:00", "2026-12-06T00:00:00+02:00", "2026-12-16T00:00:00+02:00", "2026-12-31T00:00:00+02:00"];
+  function faseDesde() { var a = FASES_PRECO[0]; FASES_PRECO.forEach(function (f) { if (new Date(f).getTime() <= AGORA) a = f; }); return a; }
   function eventosGoogle(eventos) {
     var lista = (eventos || []).filter(function (e) { return e && e.slug && e.inicio_em; }).map(function (e) {
       var url = "https://bilhetes.requinte.co.mz/comprar/?e=" + encodeURIComponent(e.slug);
@@ -683,14 +689,15 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
       var ofertas = (e.precos || []).filter(function (p) { return p.preco > 0 && p.venda_aberta !== false; }).map(function (p) {
         var mesa = p.multiplos && p.multiplos.length ? Math.min.apply(null, p.multiplos) : 0;
         var o = { "@type": "Offer", name: mesa ? nm(p.nome) + T(", mesa de ", ", table for ") + mesa + T(" pessoas", " people") : nm(p.nome), price: mesa ? p.preco * mesa : p.preco, priceCurrency: "MZN", url: url, availability: "https://schema.org/" + ((p.disponivel == null || p.disponivel > 0) ? "InStock" : "SoldOut") };
-        var ate = p.lote_termina_em || e.venda_online_ate; if (ate) o.validThrough = ate;        return o;
+        var ate = p.lote_termina_em || e.venda_online_ate; if (ate) o.validThrough = ate; o.validFrom = faseDesde(); return o;
       });
-      var ev = { "@context": "https://schema.org", "@type": "Event", name: nm(e.nome), startDate: e.inicio_em, eventStatus: "https://schema.org/EventScheduled",
+      var ev = { "@context": "https://schema.org", "@type": "Event", name: nm(e.nome), startDate: e.inicio_em, endDate: e.fim_em || FIM_EV[e.slug] || e.inicio_em, eventStatus: "https://schema.org/EventScheduled",
         eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
         location: { "@type": "Place", name: nm(e.local) || "Clube Náutico da Beira", address: { "@type": "PostalAddress", streetAddress: "Clube Náutico da Beira", addressLocality: "Beira", addressCountry: "MZ" } },
         image: [img], description: (EN && EN_RESUMO[e.slug]) || e.resumo || "", url: url,
         organizer: { "@type": "Organization", name: "Requinte Wine Restaurante", url: "https://requinte.co.mz/" } };
       if (e.portas_em && e.portas_em !== e.inicio_em) ev.doorTime = e.portas_em;
+      if (ARTISTAS_EV[e.slug]) ev.performer = ARTISTAS_EV[e.slug].map(function (n) { return { "@type": "Person", name: n }; });
       if (ofertas.length) ev.offers = ofertas;
       return ev;
     });
