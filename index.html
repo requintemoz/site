@@ -400,7 +400,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
           <h2 id="rev-tit">Entre em 2027 à beira-mar</h2>
         </div>
         <div>
-          <p id="rev-intro">Uma noite, dois ambientes: jantar com fogo de artifício no restaurante ou festa com DJs na praia. O bilhete do jantar também dá entrada na área normal da festa na praia.</p>
+          <p id="rev-intro">Uma noite, dois ambientes: jantar com fogo de artifício no restaurante ou festa com DJs na praia. O bilhete de adulto do jantar também dá acesso à zona normal do evento da rampa, sem acesso à praia.</p>
           <span class="contagem" id="contagem" hidden></span>
         </div>
       </div>
@@ -411,7 +411,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
             <h3>Jantar no restaurante</h3>
             <span class="nome">Requinte Réveillon</span>
             <p>Welcome drink e sessão de fotos à chegada, às 19h30. Jantar buffet com música acústica de Celio Figeredo e Shakil, fogo de artifício e brinde à meia-noite, e depois DJs Kooler, Riise e Lino Baiano até de madrugada. Às 3h há ceia quente.</p>
-            <p>O bilhete inclui welcome drink, buffet, ceia quente, espumante e água, e dá entrada na área normal da festa na praia; a passagem para a área VIP paga-se no caixa.</p>
+            <p>O bilhete inclui welcome drink, buffet, ceia quente, espumante e água. O bilhete de adulto dá também acesso à zona normal do evento da rampa, sem acesso à praia; esta zona poderá encher. A passagem para a zona VIP paga-se no caixa.</p>
             <div class="preco" data-preco="reveillon-clube-nautico"><span>Crianças até 3 anos não pagam.</span></div>
             <a class="btn ouro" data-comprar href="https://bilhetes.requinte.co.mz/comprar/?e=reveillon-clube-nautico">Comprar bilhetes</a>
           </div>
@@ -423,7 +423,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
             <h3>Festa na praia</h3>
             <span class="nome">Réveillon na Praia do Clube Náutico (Rampa)</span>
             <p>Na praia, junto à rampa de pesca, com DJs da África do Sul e de Moçambique. Portas às 19h, início às 21h.</p>
-            <p>A área VIP tem acesso à praia e mesas para grupos de 4 a 10 pessoas, com consumo incluído; a área normal não tem acesso à praia. Evento para maiores de 18 anos.</p>
+            <p>A zona VIP tem acesso à praia e mesas para grupos de 4 a 10 pessoas, com consumo incluído; a zona normal não tem acesso à praia. Evento para maiores de 18 anos.</p>
             <div class="preco" data-preco="clube-n-utico---praia-rampa-pesca"></div>
             <a class="btn ouro" data-comprar href="https://bilhetes.requinte.co.mz/comprar/?e=clube-n-utico---praia-rampa-pesca">Comprar bilhetes</a>
           </div>
@@ -642,7 +642,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var mesa = (ev.precos || []).filter(function (x) { return x.multiplos && x.multiplos.length && x.preco > 0 && x.disponivel !== 0; })[0];
     if (!ps.length) {
       if (!todos.length) return "";
-      var txt = mesa ? T("Ainda há mesas na área VIP, de ", "VIP-area tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas, desde ", " people are still available, from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + "." : "";
+      var txt = mesa ? T("Ainda há mesas na zona VIP, de ", "VIP-area tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas, desde ", " people are still available, from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + "." : "";
       return "<b>" + T("Bilhetes individuais esgotados", "Individual tickets sold out") + "</b>" + (txt ? "<span>" + esc(txt) + "</span>" : "");
     }
     ps.sort(function (a, b) { return a.preco - b.preco; }); var p = ps[0];
@@ -650,7 +650,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var nota = "";
     if (p.lote_termina_em) nota = (/^black friday/i.test(p.lote || "") ? T("Preço Black Friday", "Black Friday price") : T("Preço válido", "Price valid")) + T(" até ", " until ") + dia(p.lote_termina_em) + ".";
     if (ps.length === 1 && p.proximo_preco) nota += T(" Depois, ", " After that, ") + mt(p.proximo_preco) + ".";
-    if (mesa) nota += T(" Mesas na área VIP, de ", " VIP-area tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas desde ", " people from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + ".";
+    if (mesa) nota += T(" Mesas na zona VIP, de ", " VIP-area tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas desde ", " people from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + ".";
     return "<b>" + tit + "</b>" + (nota ? "<span>" + esc(nota.trim()) + "</span>" : "");
   }
   var vendaAberta = AGORA < FIM_VENDA;

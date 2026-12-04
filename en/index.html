@@ -401,7 +401,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
           <h2 id="rev-tit">Welcome 2027 by the sea</h2>
         </div>
         <div>
-          <p id="rev-intro">One night, two settings: dinner with fireworks at the restaurant, or a party with DJs on the beach. The dinner ticket also gives entry to the standard area of the beach party.</p>
+          <p id="rev-intro">One night, two settings: dinner with fireworks at the restaurant, or a party with DJs on the beach. The adult dinner ticket also gives access to the standard area of the ramp event, with no beach access.</p>
           <span class="contagem" id="contagem" hidden></span>
         </div>
       </div>
@@ -412,7 +412,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
             <h3>Dinner at the restaurant</h3>
             <span class="nome">Requinte Réveillon</span>
             <p>Welcome drink and photo session on arrival, at 19:30. Buffet dinner with acoustic music by Celio Figeredo and Shakil, fireworks and a toast at midnight, then DJs Kooler, Riise and Lino Baiano until dawn. A hot late supper is served at 3:00.</p>
-            <p>The ticket includes a welcome drink, the buffet, the hot late supper, sparkling wine and water, and gives entry to the standard area of the beach party; moving up to the VIP area is paid at the cash desk.</p>
+            <p>The ticket includes a welcome drink, the buffet, the hot late supper, sparkling wine and water. The adult ticket also gives access to the standard area of the ramp event, with no beach access; this area may fill up. Moving up to the VIP area is paid at the cash desk.</p>
             <div class="preco" data-preco="reveillon-clube-nautico"><span>Children up to 3 go free.</span></div>
             <a class="btn ouro" data-comprar href="https://bilhetes.requinte.co.mz/comprar/?e=reveillon-clube-nautico">Buy tickets</a>
           </div>
@@ -643,7 +643,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var mesa = (ev.precos || []).filter(function (x) { return x.multiplos && x.multiplos.length && x.preco > 0 && x.disponivel !== 0; })[0];
     if (!ps.length) {
       if (!todos.length) return "";
-      var txt = mesa ? T("Ainda há mesas na área VIP, de ", "VIP-area tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas, desde ", " people are still available, from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + "." : "";
+      var txt = mesa ? T("Ainda há mesas na zona VIP, de ", "VIP-area tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas, desde ", " people are still available, from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + "." : "";
       return "<b>" + T("Bilhetes individuais esgotados", "Individual tickets sold out") + "</b>" + (txt ? "<span>" + esc(txt) + "</span>" : "");
     }
     ps.sort(function (a, b) { return a.preco - b.preco; }); var p = ps[0];
@@ -651,7 +651,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var nota = "";
     if (p.lote_termina_em) nota = (/^black friday/i.test(p.lote || "") ? T("Preço Black Friday", "Black Friday price") : T("Preço válido", "Price valid")) + T(" até ", " until ") + dia(p.lote_termina_em) + ".";
     if (ps.length === 1 && p.proximo_preco) nota += T(" Depois, ", " After that, ") + mt(p.proximo_preco) + ".";
-    if (mesa) nota += T(" Mesas na área VIP, de ", " VIP-area tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas desde ", " people from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + ".";
+    if (mesa) nota += T(" Mesas na zona VIP, de ", " VIP-area tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas desde ", " people from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + ".";
     return "<b>" + tit + "</b>" + (nota ? "<span>" + esc(nota.trim()) + "</span>" : "");
   }
   var vendaAberta = AGORA < FIM_VENDA;
