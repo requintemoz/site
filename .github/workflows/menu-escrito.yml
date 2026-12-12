@@ -1,0 +1,28 @@
+# Mantém o menu escrito nas páginas /menu/, /en/menu/ e /zh/menu/ igual ao menu do restaurante
+# (nomes e descrições, sem preços; os preços chegam sempre do Loyverse quando a página abre).
+name: Menu escrito nas páginas
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 3 * * *'   # todos os dias, 5h23 de Maputo
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: menu-escrito
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Escrever o menu nas páginas
+        run: python3 .github/menu_estatico.py .
+      - name: Guardar, se mudou
+        run: |
+          if git diff --quiet; then echo "Menu igual, nada a guardar."; exit 0; fi
+          git config user.name "menu-escrito"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -am "Menu escrito nas páginas actualizado a partir do menu do restaurante"
+          git push
