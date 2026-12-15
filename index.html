@@ -792,9 +792,9 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var ls = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]).map(function (x) { return String(x).toLowerCase(); });
     var fala = function (c) { return ls.some(function (x) { return x.indexOf(c) === 0; }); };
     var txt = "";
-    if (!EN && !fala("pt")) txt = fala("zh") ? '<a href="zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a> <a href="en/" lang="en" hreflang="en">View this site in English</a>' : '<a href="en/" lang="en" hreflang="en">View this site in English</a>';
-    else if (EN && fala("zh")) txt = '<a href="../zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a>';
-    else if (EN && fala("pt")) txt = '<a href="../" lang="pt" hreflang="pt">Ver o site em português</a>';
+    if (!EN && !fala("pt")) txt = fala("zh") ? '<a href="/zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a> <a href="/en/" lang="en" hreflang="en">View this site in English</a>' : '<a href="/en/" lang="en" hreflang="en">View this site in English</a>';
+    else if (EN && fala("zh")) txt = '<a href="/zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a>';
+    else if (EN && fala("pt")) txt = '<a href="/" lang="pt" hreflang="pt">Ver o site em português</a>';
     try { if (!txt || localStorage.getItem("rq_sug_lingua") === "x") return; } catch (e) { if (!txt) return; }
     document.getElementById("sug-txt").innerHTML = txt; el.hidden = false;
     document.getElementById("sug-x").addEventListener("click", function () { el.hidden = true; try { localStorage.setItem("rq_sug_lingua", "x"); } catch (e) {} });

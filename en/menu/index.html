@@ -416,10 +416,10 @@ dialog::backdrop{background:rgba(23,19,15,.6)}
     var el = document.getElementById("sug-lingua"); if (!el) return;
     var ls = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]).map(function (x) { return String(x).toLowerCase(); });
     var fala = function (c) { return ls.some(function (x) { return x.indexOf(c) === 0; }); };
-    var raiz = L === "pt" ? "../" : "../../", txt = "";
-    if (L !== "zh" && fala("zh")) txt = '<a href="' + raiz + 'zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a>';
-    else if (L === "pt" && !fala("pt")) txt = '<a href="../en/menu/" lang="en" hreflang="en">See the menu in English</a>';
-    else if (L !== "pt" && fala("pt")) txt = '<a href="../../menu/" lang="pt" hreflang="pt">Ver o menu em português</a>';
+    var txt = "";
+    if (L !== "zh" && fala("zh")) txt = '<a href="/zh/menu/" lang="zh-Hans" hreflang="zh-Hans">查看中文菜单</a>';
+    else if (L === "pt" && !fala("pt")) txt = '<a href="/en/menu/" lang="en" hreflang="en">See the menu in English</a>';
+    else if (L !== "pt" && fala("pt")) txt = '<a href="/menu/" lang="pt" hreflang="pt">Ver o menu em português</a>';
     try { if (!txt || localStorage.getItem("rq_sug_lingua") === "x") return; } catch (e) { if (!txt) return; }
     document.getElementById("sug-txt").innerHTML = txt; el.hidden = false;
     document.getElementById("sug-x").addEventListener("click", function () { el.hidden = true; try { localStorage.setItem("rq_sug_lingua", "x"); } catch (e) {} });
