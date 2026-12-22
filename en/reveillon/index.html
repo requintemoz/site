@@ -15,7 +15,7 @@
 <meta property="og:title" content="New Year's Eve in Beira, by the sea">
 <meta property="og:description" content="Spend New Year's Eve in Beira, Mozambique, by the sea: buffet dinner with fireworks at Requinte Wine Restaurante, or a beach party with Visca and DJs at Clube Náutico. Tickets online.">
 <meta property="og:url" content="https://requinte.co.mz/en/reveillon/">
-<meta property="og:image" content="https://requinte.co.mz/img/cartaz-reveillon-praia.jpg">
+<meta property="og:image" content="https://requinte.co.mz/img/cartaz-reveillon-praia.jpg?v=7">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="1350">
 <meta name="twitter:card" content="summary_large_image">
@@ -418,7 +418,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   <section class="rv-ev" id="praia" aria-labelledby="tit-praia">
     <div class="larg grelha">
       <figure class="rv-cartaz" data-cartaz="clube-n-utico---praia-rampa-pesca">
-        <img src="/img/cartaz-reveillon-praia.jpg" srcset="/img/cartaz-reveillon-praia-600.jpg 600w, /img/cartaz-reveillon-praia-800.jpg 800w, /img/cartaz-reveillon-praia.jpg 1080w" sizes="(max-width:560px) 100vw, (max-width:1000px) 520px, 480px" alt="Beach New Year's Eve poster: Visca and Mozambican stars, Thursday 31 December at 7 pm, on the Clube Náutico beach (Rampa)" width="1080" height="1350" loading="lazy">
+        <img src="/img/cartaz-reveillon-praia.jpg?v=7" srcset="/img/cartaz-reveillon-praia-600.jpg?v=7 600w, /img/cartaz-reveillon-praia-800.jpg?v=7 800w, /img/cartaz-reveillon-praia.jpg?v=7 1080w" sizes="(max-width:560px) 100vw, (max-width:1000px) 520px, 480px" alt="Requinte and JS Eventos New Year's Eve poster: Visca and guest artists, Thursday 31 December at 7 pm, at Clube Náutico da Beira, with Normal, VIP and VVIP tickets" width="1080" height="1350" loading="lazy">
       </figure>
       <div>
         <p class="eti">Setting 2</p>
@@ -565,7 +565,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
   function google(evs) {
     var l = evs.filter(function (e) { return e && e.slug && e.inicio_em; }).map(function (e) {
       var url = "https://bilhetes.requinte.co.mz/comprar/?e=" + encodeURIComponent(e.slug);
-      var arte = e.slug === "reveillon-clube-nautico" ? "/img/arte-requinte-reveillon.jpg" : "/img/cartaz-reveillon-praia.jpg";
+      var arte = e.slug === "reveillon-clube-nautico" ? "/img/arte-requinte-reveillon.jpg" : "/img/cartaz-reveillon-praia.jpg?v=7";
       var ps = e.precos || [];
       var of = ps.filter(function (p) { return p.preco > 0 && p.venda_aberta !== false; }).map(function (p) {
         var a = p.multiplos && p.multiplos.length ? Math.min.apply(null, p.multiplos) : 0;
