@@ -425,7 +425,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
             <h3>Party on the beach</h3>
             <span class="nome">New Year's Eve on the Beach at Clube Náutico (Rampa)</span>
             <p>On the beach, by the fishing ramp, with DJs from South Africa and Mozambique. From 19:00. Organised by Requinte and JS Eventos.</p>
-            <p>Normal, VIP and VVIP tickets. Tables with VIP and VVIP only, for groups of 4 to 10, with drinks credit included; the table does not include entry, so each person also pays for a VIP or VVIP ticket. Normal entry is subject to capacity. Over 18s only.</p>
+            <p>Normal, VIP and VVIP tickets. VVIP tables for groups of 4 to 10, with VVIP entry and drinks credit included. Normal entry is subject to capacity. Over 18s only.</p>
             <div class="preco" data-preco="clube-n-utico---praia-rampa-pesca"></div>
             <a class="btn ouro" data-comprar href="https://bilhetes.requinte.co.mz/comprar/?e=clube-n-utico---praia-rampa-pesca">Buy tickets</a>
           </div>
@@ -644,7 +644,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var mesa = (ev.precos || []).filter(function (x) { return x.multiplos && x.multiplos.length && x.preco > 0 && x.disponivel !== 0; })[0];
     if (!ps.length) {
       if (!todos.length) return "";
-      var txt = mesa ? T("Ainda há mesas VIP e VVIP, de ", "VIP and VVIP tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas, desde ", " people are still available, from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + T(", mais o bilhete de cada pessoa.", ", plus each person's ticket.") : "";
+      var txt = mesa ? T("Ainda há mesas VVIP, de ", "VVIP tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas, desde ", " people are still available, from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + T(", com a entrada incluída.", ", entry included.") : "";
       return "<b>" + T("Bilhetes individuais esgotados", "Individual tickets sold out") + "</b>" + (txt ? "<span>" + esc(txt) + "</span>" : "");
     }
     ps.sort(function (a, b) { return a.preco - b.preco; }); var p = ps[0];
@@ -652,7 +652,7 @@ a.panfleto:hover .cartaz{transform:translateY(-4px)}
     var nota = "";
     if (p.lote_termina_em) nota = (/^black friday/i.test(p.lote || "") ? T("Preço Black Friday", "Black Friday price") : T("Preço válido", "Price valid")) + T(" até ", " until ") + dia(p.lote_termina_em) + ".";
     if (ps.length === 1 && p.proximo_preco) nota += T(" Depois, ", " After that, ") + mt(p.proximo_preco) + ".";
-    if (mesa) nota += T(" Mesas VIP e VVIP, de ", " VIP and VVIP tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas desde ", " people from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + T(", mais o bilhete de cada pessoa.", ", plus each person's ticket.");
+    if (mesa) nota += T(" Mesas VVIP, de ", " VVIP tables for ") + Math.min.apply(null, mesa.multiplos) + T(" a ", " to ") + Math.max.apply(null, mesa.multiplos) + T(" pessoas desde ", " people from ") + mt(mesa.preco * Math.min.apply(null, mesa.multiplos)) + T(", com a entrada incluída.", ", entry included.");
     return "<b>" + tit + "</b>" + (nota ? "<span>" + esc(nota.trim()) + "</span>" : "");
   }
   var vendaAberta = AGORA < FIM_VENDA;
